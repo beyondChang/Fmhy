@@ -6,6 +6,7 @@ import OptimizeExclude from 'vite-plugin-optimize-exclude'
 import { VitePWA } from 'vite-plugin-pwa'
 import Terminal from 'vite-plugin-terminal'
 import { defineConfig } from 'vitepress'
+import { baseUrl } from './base'
 import {
   commitRef,
   feedback,
@@ -29,8 +30,6 @@ import { transformsPlugin } from './transformer'
 import { replaceNoteLink } from './utils/markdown'
 
 // @unocss-include
-
-const baseUrl = process.env.GITHUB_ACTIONS ? '/edit' : '/'
 
 // Sitemap host. Returns a bare origin from a bare host or http(s) URL, or
 // undefined when the value is unusable, so a bad value can never reach the
@@ -90,26 +89,34 @@ export default defineConfig({
     ['meta', { name: 'og:type', content: 'website' }],
     ['meta', { name: 'og:locale', content: 'en' }],
     // ['meta', { 'http-equiv': 'onion-location', content: 'http://fnp47tywqhwygfkkik3dkgreocdbevjslzs6fw4zbotomcbqeuyahjqd.onion' }],
-    ['link', { rel: 'icon', href: '/fmhy.ico' }],
+    ['link', { rel: 'icon', href: `${baseUrl}fmhy.ico` }],
     [
       'link',
       {
         rel: 'alternate',
         type: 'application/rss+xml',
         title: 'FMHY RSS Feed',
-        href: '/feed.rss'
+        href: `${baseUrl}feed.rss`
       }
     ],
     // PWA
-    ['link', { rel: 'manifest', href: '/manifest.json' }],
+    ['link', { rel: 'manifest', href: `${baseUrl}manifest.json` }],
     [
       'link',
-      { rel: 'alternate icon', href: '/pwa_icon.png', type: 'image/png' }
+      {
+        rel: 'alternate icon',
+        href: `${baseUrl}pwa_icon.png`,
+        type: 'image/png'
+      }
     ],
     ['meta', { name: 'keywords', content: meta.keywords.join(' ') }],
     [
       'link',
-      { rel: 'apple-touch-icon', href: '/pwa_icon.png', sizes: '192x192' }
+      {
+        rel: 'apple-touch-icon',
+        href: `${baseUrl}pwa_icon.png`,
+        sizes: '192x192'
+      }
     ],
     ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
     [
@@ -342,7 +349,9 @@ export default defineConfig({
   themeConfig: {
     search,
     footer: {
-      message: `${feedback} (rev: ${commitRef})`,
+      // The shared `feedback` snippet is raw HTML, so prefix its link with the
+      // deployment base explicitly.
+      message: `${feedback.replace('href="/', `href="${baseUrl}`)} (rev: ${commitRef})`,
       copyright:
         `© ${new Date().getFullYear()}, <a href="https://i.ibb.co/VJQmQ9t/image.png">Estd 2018.</a>` +
         `<br/> This site does not host any files.`

@@ -2,7 +2,6 @@ import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
 import * as nodeModule from 'node:module'
 import path from 'node:path'
-import process from 'node:process'
 import { after, test } from 'node:test'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import {
@@ -10,9 +9,10 @@ import {
   disposeMdItInstance,
   resolveConfig
 } from 'vitepress'
+import { resolveBaseUrl } from '../docs/.vitepress/base.ts'
 
-const baseUrl = process.env.GITHUB_ACTIONS ? '/edit' : '/'
-const base = process.env.GITHUB_ACTIONS ? '/edit' : ''
+const baseUrl = resolveBaseUrl()
+const base = baseUrl.replace(/\/$/, '')
 
 async function createRenderer() {
   // Fast path: load only the markdown plugins instead of resolving the full

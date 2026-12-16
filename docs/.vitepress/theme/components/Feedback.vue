@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { FeedbackType } from '../../types/Feedback'
-import { useRouter } from 'vitepress'
+import { useRouter, withBase } from 'vitepress'
 import { computed, onMounted, onUnmounted, reactive, ref } from 'vue'
 import { feedbackOptions, getFeedbackOption } from '../../types/Feedback'
 import {
@@ -403,7 +403,7 @@ const resetFeedback = () => {
           <div v-if="feedback.type === 'suggestion'" class="mb-2 text-sm">
             <p>
               Please read the
-              <a href="/other/contributing">contribution guide</a>
+              <a :href="withBase('/other/contributing')">contribution guide</a>
               before submitting your feedback, and be sure to include a link if
               you want something added!
             </p>
@@ -483,7 +483,7 @@ const resetFeedback = () => {
             our
             <a
               class="text-primary text-underline font-semibold"
-              href="/other/discord"
+              :href="withBase('/other/discord')"
             >
               Discord.
             </a>

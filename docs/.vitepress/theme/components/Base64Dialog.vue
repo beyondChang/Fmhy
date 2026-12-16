@@ -7,6 +7,7 @@ import {
   DialogRoot,
   DialogTitle
 } from 'reka-ui'
+import { withBase } from 'vitepress'
 import { ref } from 'vue'
 
 const props = defineProps<{
@@ -86,7 +87,7 @@ const openLink = () => {
               </a>
               (using a
               <a
-                href="/internet-tools#userscripts"
+                :href="withBase('/internet-tools#userscripts')"
                 target="_blank"
                 class="dialog-link"
               >
@@ -99,7 +100,7 @@ const openLink = () => {
           <p class="dialog-footer-hint">
             For more options:
             <a
-              href="/text-tools#encode-decode"
+              :href="withBase('/text-tools#encode-decode')"
               target="_blank"
               class="dialog-link"
             >
