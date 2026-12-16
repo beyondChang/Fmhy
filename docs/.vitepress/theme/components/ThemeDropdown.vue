@@ -49,8 +49,8 @@ onUnmounted(() => {
           type="button"
           class="theme-dropdown-toggle"
           :class="{ active: shown }"
-          title="Appearance and themes"
-          aria-label="Appearance and themes"
+          title="外观与主题"
+          aria-label="外观与主题"
         >
           <ClientOnly>
             <div class="i-ph-palette-duotone text-xl" />

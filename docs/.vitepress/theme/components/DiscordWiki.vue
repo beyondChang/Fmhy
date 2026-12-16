@@ -54,7 +54,7 @@ function isDiscordInvite(url: string): boolean {
 function linkHtml(safe: string, label: string): string {
   const href = `href="${escapeHtml(safe)}" rel="noopener noreferrer" target="_blank"`
   return isDiscordInvite(safe)
-    ? `<a class="dw-join" ${href}>Join Server</a>`
+    ? `<a class="dw-join" ${href}>加入服务器</a>`
     : `<a ${href}>${label}</a>`
 }
 
@@ -166,7 +166,7 @@ async function load() {
     const response = await fetch(SOURCE_URL, { cache: 'no-store' })
     if (!response.ok) throw new Error(`HTTP ${response.status}`)
     const markdown = await response.text()
-    if (!markdown.trim()) throw new Error('empty document')
+    if (!markdown.trim()) throw new Error('文档为空')
 
     const parsed = renderBody(markdown)
     statusText.value = parsed.label
@@ -192,33 +192,31 @@ onMounted(load)
 
     <noscript>
       <p class="dw-note">
-        This page loads its content with JavaScript. View the
+        此页面需要 JavaScript 才能加载内容。请直接查看
         <a :href="WIKI_URL" target="_blank" rel="noopener noreferrer">
-          FMHY Discord wiki on GitHub
+          GitHub 上的 FMHY Discord Wiki
         </a>
-        instead.
+        。
       </p>
     </noscript>
 
     <ClientOnly>
-      <p v-if="status === 'loading'" class="dw-note">Loading…</p>
+      <p v-if="status === 'loading'" class="dw-note">加载中…</p>
 
       <p v-else-if="status === 'error'" class="dw-note">
-        Could not load ({{ errorText }}).
+        加载失败（{{ errorText }}）。
       </p>
 
       <template v-else>
         <p class="dw-status">
-          <span class="dw-status-label">Current Status:</span>
+          <span class="dw-status-label">当前状态：</span>
           <span class="dw-pill" :class="`dw-pill-${tone}`">
             {{ statusText }}
           </span>
         </p>
         <div class="dw-body" v-html="bodyHtml"></div>
         <p class="dw-source">
-          <a :href="WIKI_URL" target="_blank" rel="noopener noreferrer">
-            Source
-          </a>
+          <a :href="WIKI_URL" target="_blank" rel="noopener noreferrer">来源</a>
         </p>
       </template>
     </ClientOnly>

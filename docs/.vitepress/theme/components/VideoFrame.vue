@@ -4,7 +4,7 @@ withDefaults(
     title?: string
     src: string
   }>(),
-  { title: 'YouTube video frame' }
+  { title: 'YouTube 视频画面' }
 )
 </script>
 

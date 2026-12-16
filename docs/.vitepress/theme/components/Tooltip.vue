@@ -24,7 +24,7 @@ const triggers = computed(() => (isHoverable.value ? ['hover'] : ['click']))
   >
     <button
       type="button"
-      :aria-label="title || 'More information'"
+      :aria-label="title || '更多信息'"
       class="tooltip-trigger relative inline-flex items-center justify-center leading-none p-0 select-none font-bold cursor-pointer transition-all h-[1.5em] w-[1.5em] overflow-visible align-middle"
     >
       <div

@@ -1,7 +1,7 @@
 import type { Theme } from '../types'
 
 export const monochromeTheme: Theme = {
-  displayName: 'Monochrome',
+  displayName: '单色',
   preview: '#808080',
   modes: {
     light: {

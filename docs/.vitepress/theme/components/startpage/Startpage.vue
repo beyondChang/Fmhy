@@ -16,25 +16,25 @@ const handleFocusChange = (focused: boolean) => {
 
       <div class="hidden sm:block space-y-2 text-sm text-text-2">
         <p>
-          Press
+          按
           <kbd class="kbd">/</kbd>
-          anywhere to focus the search box
+          可在任意位置聚焦搜索框
         </p>
         <p>
-          Use
+          使用
           <kbd class="kbd">Alt + a/s/d/f</kbd>
-          to search different platforms
+          切换不同平台的搜索
         </p>
         <p>
-          Type bookmark chords (like
+          在搜索框未聚焦时输入书签快捷键（例如
           <kbd class="kbd px-1.5 py-0.5">H</kbd>
           <kbd class="kbd px-1.5 py-0.5">N</kbd>
-          for Hacker News) when search is not focused
+          代表 Hacker News）
         </p>
         <p>
-          Press
+          按
           <kbd class="kbd">Enter</kbd>
-          to search SearXNG (hosted by us) by default
+          默认使用我们托管的 SearXNG 进行搜索
         </p>
       </div>
     </div>

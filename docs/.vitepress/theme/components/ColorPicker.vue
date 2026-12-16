@@ -66,13 +66,13 @@ const isPresetActive = (t: string) => {
       <div
         class="text-[11px] font-semibold text-[var(--vp-c-text-3)] uppercase tracking-wider mb-2"
       >
-        Color Themes
+        颜色主题
       </div>
       <div
         class="flex flex-wrap"
         :class="compact ? 'gap-1.5' : 'gap-2'"
         role="group"
-        aria-label="Color Themes"
+        aria-label="颜色主题"
       >
         <div v-for="color in colorOptions" :key="color">
           <button
@@ -114,13 +114,13 @@ const isPresetActive = (t: string) => {
       <div
         class="text-[11px] font-semibold text-[var(--vp-c-text-3)] uppercase tracking-wider mb-2"
       >
-        Theme Presets
+        主题预设
       </div>
       <div
         class="flex flex-wrap"
         :class="compact ? 'gap-1.5' : 'gap-2'"
         role="group"
-        aria-label="Theme Presets"
+        aria-label="主题预设"
       >
         <div v-for="t in presetThemeNames" :key="t">
           <button

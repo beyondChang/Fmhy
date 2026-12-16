@@ -149,7 +149,7 @@ onUnmounted(() => {
         <input
           ref="inputRef"
           v-model="query"
-          placeholder="What would you like to search for?"
+          placeholder="你想搜索什么？"
           class="w-full pl-10 pr-3 py-3 text-lg rounded-md shadow-sm transition-colors bg-bg-elv text-text border-2 outline-none border-div hover:border-primary"
           @focus="handleInputFocus"
           @blur="handleInputBlur"

@@ -73,7 +73,7 @@ export default defineConfig({
   title: 'FMHY',
   description: meta.description,
   titleTemplate: ':title • freemediaheckyeah',
-  lang: 'en-US',
+  lang: 'zh-CN',
   lastUpdated: false,
   cleanUrls: true,
   appearance: true,
@@ -87,7 +87,7 @@ export default defineConfig({
   head: [
     ['meta', { name: 'theme-color', content: '#7bc5e4' }],
     ['meta', { name: 'og:type', content: 'website' }],
-    ['meta', { name: 'og:locale', content: 'en' }],
+    ['meta', { name: 'og:locale', content: 'zh_CN' }],
     // ['meta', { 'http-equiv': 'onion-location', content: 'http://fnp47tywqhwygfkkik3dkgreocdbevjslzs6fw4zbotomcbqeuyahjqd.onion' }],
     ['link', { rel: 'icon', href: `${baseUrl}fmhy.ico` }],
     [
@@ -95,7 +95,7 @@ export default defineConfig({
       {
         rel: 'alternate',
         type: 'application/rss+xml',
-        title: 'FMHY RSS Feed',
+        title: 'FMHY RSS 订阅',
         href: `${baseUrl}feed.rss`
       }
     ],
@@ -338,6 +338,17 @@ export default defineConfig({
   },
   markdown: {
     emoji: { defs },
+    codeCopyButtonTitle: '复制代码',
+    container: {
+      tipLabel: '提示',
+      infoLabel: '信息',
+      warningLabel: '警告',
+      dangerLabel: '危险',
+      detailsLabel: '详细信息',
+      noteLabel: '注意',
+      importantLabel: '重要',
+      cautionLabel: '小心'
+    },
     config(md) {
       md.use(emojiRender)
       md.use(toggleStarredPlugin)
@@ -351,19 +362,38 @@ export default defineConfig({
     footer: {
       // The shared `feedback` snippet is raw HTML, so prefix its link with the
       // deployment base explicitly.
-      message: `${feedback.replace('href="/', `href="${baseUrl}`)} (rev: ${commitRef})`,
+      message: `${feedback.replace('href="/', `href="${baseUrl}`)} (版本：${commitRef})`,
       copyright:
-        `© ${new Date().getFullYear()}, <a href="https://i.ibb.co/VJQmQ9t/image.png">Estd 2018.</a>` +
-        `<br/> This site does not host any files.`
+        `© ${new Date().getFullYear()}, <a href="https://i.ibb.co/VJQmQ9t/image.png">始于 2018 年。</a>` +
+        `<br/> 本站不托管任何文件。`
     },
     editLink: {
       pattern: 'https://github.com/fmhy/edit/edit/main/docs/:path',
-      text: 'Edit this page'
+      text: '在 GitHub 上编辑此页',
+      ariaLabel: '在 GitHub 上编辑此页'
     },
-    outline: 'deep',
+    outline: { level: 'deep', label: '本页目录' },
+    docFooter: {
+      prev: '上一页',
+      next: '下一页'
+    },
+    darkModeSwitchLabel: '外观',
+    lightModeSwitchTitle: '切换到浅色模式',
+    darkModeSwitchTitle: '切换到深色模式',
+    sidebarMenuLabel: '菜单',
+    returnToTopLabel: '回到顶部',
+    langMenuLabel: '切换语言',
+    skipToContentLabel: '跳到主要内容',
+    notFound: {
+      code: '404',
+      title: '页面未找到',
+      quote: '但如果你不改变方向、不停寻找，也许会到达你正前往的地方。',
+      linkText: '返回首页',
+      linkLabel: '返回首页'
+    },
     logo: {
       src: '/fmhy.ico',
-      alt: 'FMHY Logo'
+      alt: 'FMHY 标志'
     },
     nav,
     sidebar,

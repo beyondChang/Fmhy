@@ -22,8 +22,8 @@ interface ModeChoice {
 }
 
 const modeChoices: ModeChoice[] = [
-  { mode: 'light', label: 'Light', icon: 'i-ph-sun-duotone' },
-  { mode: 'dark', label: 'Dark', icon: 'i-ph-moon-duotone' },
+  { mode: 'light', label: '浅色', icon: 'i-ph-sun-duotone' },
+  { mode: 'dark', label: '深色', icon: 'i-ph-moon-duotone' },
   {
     mode: 'dark',
     label: 'AMOLED',
@@ -61,8 +61,8 @@ const selectMode = async (choice: ModeChoice, event: MouseEvent) => {
 
 <template>
   <div class="appearance-panel">
-    <div class="appearance-panel-title">Appearance</div>
-    <div role="group" aria-label="Display mode">
+    <div class="appearance-panel-title">外观</div>
+    <div role="group" aria-label="显示模式">
       <button
         v-for="choice in modeChoices"
         :key="choice.label"

@@ -59,11 +59,11 @@ const confirm = () => {
             class="i-ph-warning-circle-duotone critical-dialog-icon"
             aria-hidden="true"
           />
-          {{ title || 'Warning' }}
+          {{ title || '警告' }}
         </DialogTitle>
 
         <DialogDescription class="critical-dialog-text">
-          Please read this before continuing.
+          继续之前请先阅读以下内容。
         </DialogDescription>
 
         <div class="critical-dialog-body vp-doc">
@@ -76,7 +76,7 @@ const confirm = () => {
             type="checkbox"
             class="critical-checkbox"
           />
-          <span class="critical-checkbox-label">Don't show again</span>
+          <span class="critical-checkbox-label">不再显示</span>
         </label>
 
         <div class="critical-dialog-actions">
@@ -85,14 +85,14 @@ const confirm = () => {
             class="critical-dialog-btn critical-dialog-btn-secondary"
             @click="close"
           >
-            Cancel
+            取消
           </button>
           <button
             type="button"
             class="critical-dialog-btn critical-dialog-btn-primary"
             @click="confirm"
           >
-            Continue
+            继续
           </button>
         </div>
       </DialogContent>

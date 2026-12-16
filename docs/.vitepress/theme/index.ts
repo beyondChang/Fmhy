@@ -42,7 +42,7 @@ import Tag from './components/Tag.vue'
 import Tooltip from './components/Tooltip.vue'
 import VideoFrame from './components/VideoFrame.vue'
 
-const removalDateFormat = new Intl.DateTimeFormat('en-US', {
+const removalDateFormat = new Intl.DateTimeFormat('zh-CN', {
   dateStyle: 'long',
   timeZone: 'UTC'
 })
@@ -57,11 +57,7 @@ function removedDateTooltip(date: string): string {
   )
   const days = Math.round((today - removedAt.getTime()) / 86_400_000)
   const relative =
-    days === 0
-      ? 'Today'
-      : days > 0
-        ? `${days} day${days === 1 ? '' : 's'} ago`
-        : `In ${-days} day${days === -1 ? '' : 's'}`
+    days === 0 ? '今天' : days > 0 ? `${days} 天前` : `${-days} 天后`
 
   return `<strong>${relative}</strong><br><time datetime="${date}">${removalDateFormat.format(removedAt)}</time>`
 }

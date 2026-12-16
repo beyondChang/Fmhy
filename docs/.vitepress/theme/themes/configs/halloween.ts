@@ -1,7 +1,7 @@
 import type { Theme } from '../types'
 
 export const halloweenTheme: Theme = {
-  displayName: 'Halloween',
+  displayName: '万圣节',
   preview: 'linear-gradient(135deg, #EA580C 0%, #7C3AED 100%)',
   modes: {
     light: {

@@ -49,7 +49,7 @@ onMounted(() => {
     >
       <button
         type="button"
-        :aria-label="title ? `Warning: ${title}` : 'More information'"
+        :aria-label="title ? `警告：${title}` : '更多信息'"
         aria-haspopup="dialog"
         :aria-expanded="shown"
         class="warning-note-trigger relative inline-flex items-center justify-center leading-none p-0 select-none font-bold cursor-pointer h-[1.5em] w-[1.5em] overflow-visible align-middle"

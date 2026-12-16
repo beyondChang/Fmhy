@@ -52,59 +52,59 @@ const openLink = () => {
             class="i-ph-info-duotone dialog-icon w-5 h-5"
             aria-hidden="true"
           />
-          Base64 Link
+          Base64 链接
         </DialogTitle>
 
         <DialogDescription class="dialog-text">
-          This link is Base64 encoded and needs to be decoded before use.
+          此链接经过 Base64 编码，使用前需要先解码。
         </DialogDescription>
 
         <div>
           <p class="dialog-text dialog-text-subtitle">
-            To decode it, you can use:
+            你可以使用以下工具进行解码：
           </p>
           <ul class="dialog-list">
             <li>
-              An online tool:
+              在线工具：
               <a
                 href="https://www.base64decode.org/"
                 target="_blank"
                 rel="noreferrer"
                 class="dialog-link"
               >
-                Base64 Decode
+                Base64 解码
               </a>
             </li>
             <li>
-              A userscript:
+              用户脚本：
               <a
                 href="https://greasyfork.org/en/scripts/485772-fmhy-base64-auto-decoder"
                 target="_blank"
                 rel="noreferrer"
                 class="dialog-link"
               >
-                FMHY Base64 Auto Decoder
+                FMHY Base64 自动解码器
               </a>
-              (using a
+              （需要
               <a
                 :href="withBase('/internet-tools#userscripts')"
                 target="_blank"
                 class="dialog-link"
               >
-                userscript manager
+                用户脚本管理器
               </a>
-              )
+              ）
             </li>
           </ul>
 
           <p class="dialog-footer-hint">
-            For more options:
+            更多选项：
             <a
               :href="withBase('/text-tools#encode-decode')"
               target="_blank"
               class="dialog-link"
             >
-              Base64 Decoders
+              Base64 解码器
             </a>
           </p>
         </div>
@@ -115,7 +115,7 @@ const openLink = () => {
             type="checkbox"
             class="dialog-checkbox"
           />
-          <span class="dialog-checkbox-label">Don't show again</span>
+          <span class="dialog-checkbox-label">不再显示</span>
         </label>
 
         <div class="dialog-actions">
@@ -124,14 +124,14 @@ const openLink = () => {
             class="dialog-btn dialog-btn-secondary"
             @click="close"
           >
-            Cancel
+            取消
           </button>
           <button
             type="button"
             class="dialog-btn dialog-btn-primary"
             @click="openLink"
           >
-            Open Link
+            打开链接
           </button>
         </div>
       </DialogContent>

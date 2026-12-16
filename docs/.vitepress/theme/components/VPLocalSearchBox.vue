@@ -282,7 +282,7 @@ const buttonText = computed(() => {
   return (
     options?.locales?.[localeIndex.value]?.translations?.button?.buttonText ||
     options?.translations?.button?.buttonText ||
-    'Search'
+    '搜索'
   )
 })
 
@@ -1306,18 +1306,18 @@ onKeyStroke('ArrowRight', (event) => {
 // Translations
 const defaultTranslations: { modal: ModalTranslations } = {
   modal: {
-    displayDetails: 'Display detailed list',
-    resetButtonTitle: 'Reset search',
-    backButtonTitle: 'Close search',
-    noResultsText: 'No results for',
+    displayDetails: '显示详细列表',
+    resetButtonTitle: '重置搜索',
+    backButtonTitle: '关闭搜索',
+    noResultsText: '未找到结果：',
     footer: {
-      selectText: 'to select',
-      selectKeyAriaLabel: 'enter',
-      navigateText: 'to navigate',
-      navigateUpKeyAriaLabel: 'up arrow',
-      navigateDownKeyAriaLabel: 'down arrow',
-      closeText: 'to close',
-      closeKeyAriaLabel: 'escape'
+      selectText: '选择',
+      selectKeyAriaLabel: '回车',
+      navigateText: '导航',
+      navigateUpKeyAriaLabel: '上箭头',
+      navigateDownKeyAriaLabel: '下箭头',
+      closeText: '关闭',
+      closeKeyAriaLabel: 'Esc'
     }
   }
 }
@@ -1325,20 +1325,20 @@ const defaultTranslations: { modal: ModalTranslations } = {
 const translate = createSearchTranslate(defaultTranslations)
 
 const customTitles = {
-  prevMatch: 'Previous match',
-  nextMatch: 'Next match',
-  fuzzyOn: 'Switch to Semantic Search (downloads a 7 MB model once)',
-  fuzzyOff: 'Switch to Fuzzy Search',
-  urlOn: 'Only search names and text',
-  urlOff: 'Search link URLs too',
-  urlAuto: 'URL detected — searching link URLs. Click to keep this on.',
-  semanticOn: 'Switch to Exact Search',
-  semanticLoading: 'Loading semantic search model...',
-  semanticError: 'Semantic search failed to load. Click for exact search',
-  searching: 'Searching...',
-  cycleMatches: 'to cycle matches',
-  detailedViewOn: 'Detailed view',
-  detailedViewOff: 'Compact view'
+  prevMatch: '上一个匹配项',
+  nextMatch: '下一个匹配项',
+  fuzzyOn: '切换到语义搜索（首次会下载 7 MB 模型）',
+  fuzzyOff: '切换到模糊搜索',
+  urlOn: '仅搜索名称和文本',
+  urlOff: '同时搜索链接 URL',
+  urlAuto: '检测到 URL — 正在搜索链接 URL。点击可保持开启。',
+  semanticOn: '切换到精确搜索',
+  semanticLoading: '正在加载语义搜索模型...',
+  semanticError: '语义搜索加载失败。点击使用精确搜索',
+  searching: '搜索中...',
+  cycleMatches: '切换匹配项',
+  detailedViewOn: '详细视图',
+  detailedViewOff: '紧凑视图'
 }
 
 // Back
@@ -1744,10 +1744,10 @@ function isSamePageComparison(destPath: string) {
                 <span class="visually-hidden">
                   {{
                     isFuzzySearch
-                      ? 'Fuzzy Search Active'
+                      ? '模糊搜索已开启'
                       : isSemanticSearch
-                        ? 'Semantic Search Active'
-                        : 'Exact Search Active'
+                        ? '语义搜索已开启'
+                        : '精确搜索已开启'
                   }}
                 </span>
               </button>
@@ -1773,10 +1773,10 @@ function isSamePageComparison(destPath: string) {
                 <span class="visually-hidden">
                   {{
                     isUrlSearch
-                      ? 'URL Search Active'
+                      ? 'URL 搜索已开启'
                       : urlSearchAuto
-                        ? 'URL Search Auto-Active'
-                        : 'URL Search Off'
+                        ? 'URL 搜索自动开启'
+                        : 'URL 搜索关闭'
                   }}
                 </span>
               </button>
@@ -1795,8 +1795,8 @@ function isSamePageComparison(destPath: string) {
 
           <div v-if="filterText" class="results-header">
             <span v-if="results.length" class="results-info-text">
-              Showing {{ results.length }} of {{ totalResultsCount
-              }}{{ mayHaveMore ? '+' : '' }} matches
+              显示 {{ results.length }} / {{ totalResultsCount
+              }}{{ mayHaveMore ? '+' : '' }} 条匹配结果
             </span>
             <button
               v-if="!disableDetailedView"
@@ -1828,10 +1828,10 @@ function isSamePageComparison(destPath: string) {
               class="category-chip"
               :class="{ active: !activeCategory }"
               :aria-pressed="!activeCategory"
-              title="All sections"
+              title="所有分区"
               @click="selectCategory('')"
             >
-              All
+              全部
               <span class="chip-count">{{ totalCategoryCount }}</span>
             </button>
             <button
@@ -1959,12 +1959,12 @@ function isSamePageComparison(destPath: string) {
                   v-if="activeCategory && totalCategoryCount > 0"
                   class="no-results-category"
                 >
-                  No results in {{ activeCategoryLabel }}
+                  在 {{ activeCategoryLabel }} 中未找到结果
                   <button
                     class="try-fuzzy-btn"
                     @click="selectCategory(activeCategory)"
                   >
-                    Show all sections
+                    显示所有分区
                   </button>
                 </div>
                 <div v-else>
@@ -1972,10 +1972,10 @@ function isSamePageComparison(destPath: string) {
                 </div>
                 <div v-if="!isFuzzySearch" class="no-results-actions">
                   <button class="try-fuzzy-btn" @click="tryFuzzySearch">
-                    Try fuzzy search?
+                    尝试模糊搜索？
                   </button>
                   <template v-if="autoSuggestions.length">
-                    <span class="did-you-mean">Did you mean:</span>
+                    <span class="did-you-mean">你是不是想找：</span>
                     <button
                       v-for="s in autoSuggestions"
                       :key="s"
@@ -1993,9 +1993,9 @@ function isSamePageComparison(destPath: string) {
                 class="recent-searches"
               >
                 <div class="recent-header">
-                  <span class="recent-label">Recent</span>
+                  <span class="recent-label">最近搜索</span>
                   <button class="clear-all-btn" @click="clearAllRecentSearches">
-                    Clear all
+                    全部清除
                   </button>
                 </div>
                 <div class="recent-items">
@@ -2009,7 +2009,7 @@ function isSamePageComparison(destPath: string) {
                     </button>
                     <button
                       class="recent-delete-btn"
-                      title="Remove search"
+                      title="删除搜索记录"
                       @click.stop.prevent="removeRecentSearch(s)"
                     >
                       <span class="vpi-delete delete-icon-mini" />
@@ -2029,11 +2029,11 @@ function isSamePageComparison(destPath: string) {
                   class="show-more-btn"
                   @click="resultLimit += RESULTS_PAGE_SIZE"
                 >
-                  Show more results
+                  显示更多结果
                   <template
                     v-if="!mayHaveMore && totalResultsCount > results.length"
                   >
-                    ({{ totalResultsCount - results.length }} remaining)
+                    （还剩 {{ totalResultsCount - results.length }} 条）
                   </template>
                 </button>
               </li>

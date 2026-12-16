@@ -3,9 +3,20 @@ import { colors } from '../../utils/colors'
 
 export type ColorNames = keyof typeof colors
 
+const colorDisplayNames: Record<string, string> = {
+  swarm: '蜂群',
+  turquoise: '绿松石',
+  carnation: '康乃馨',
+  cerise: '樱桃红',
+  meadow: '草地绿',
+  merlin: '梅林',
+  'blue-violet': '蓝紫色'
+}
+
 export const normalizeColorName = (colorName: string): string =>
+  colorDisplayNames[colorName] ??
   colorName.replaceAll(/-/g, ' ').charAt(0).toUpperCase() +
-  colorName.slice(1).replaceAll(/-/g, ' ')
+    colorName.slice(1).replaceAll(/-/g, ' ')
 
 export const generateThemeFromColor = (colorName: ColorNames): Theme => {
   const colorSet = colors[colorName]

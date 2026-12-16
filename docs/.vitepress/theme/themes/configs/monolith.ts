@@ -1,7 +1,7 @@
 import type { Theme } from '../types'
 
 export const monolithTheme: Theme = {
-  displayName: 'Monolith',
+  displayName: '巨石',
   preview: '',
   fonts: {
     body: "'JetBrains Mono', monospace"

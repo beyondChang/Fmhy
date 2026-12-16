@@ -36,14 +36,14 @@ export interface Option {
 
 export const feedbackOptions: Option[] = [
   {
-    label: '💡 I have a suggestion',
+    label: '💡 我有建议',
     value: 'suggestion'
   },
   {
-    label: '👍 I appreciate the work',
+    label: '👍 我很欣赏你们的工作',
     value: 'appreciation'
   },
-  { label: '📂 Something else', value: 'other' }
+  { label: '📂 其他内容', value: 'other' }
 ]
 
 export function getFeedbackOption(

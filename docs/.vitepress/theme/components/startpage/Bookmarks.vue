@@ -91,7 +91,7 @@ const initialBookmarksData: BookmarkType[] = [
     icon: 'i-simple-icons:wikipedia'
   },
   {
-    name: "Beginner's Guide",
+    name: '新手指南',
     chord: 'BG',
     url: '/beginners-guide',
     icon: 'i-lucide:book-open-text'
@@ -339,14 +339,14 @@ onUnmounted(() => {
     <div class="flex items-center justify-between">
       <div class="flex items-center gap-2 text-text-2">
         <i class="i-lucide:bookmark w-5 h-5" />
-        <h2 class="text-xl">Bookmarks</h2>
+        <h2 class="text-xl">书签</h2>
       </div>
       <div class="flex items-center gap-2">
         <div
           v-if="currentChordInput"
           class="px-3 py-1 rounded-md text-sm font-medium bg-yellow-200/20 text-yellow-600"
         >
-          Chord: {{ currentChordInput }}...
+          快捷键：{{ currentChordInput }}...
         </div>
 
         <!-- Add Bookmark Button -->
@@ -356,39 +356,39 @@ onUnmounted(() => {
               class="flex items-center gap-2 px-3 py-1.5 rounded-md text-sm font-medium bg-bg-alt text-white hover:opacity-80 transition-opacity"
             >
               <i class="i-lucide:plus w-4 h-4" />
-              Add Bookmark
+              添加书签
             </button>
           </DialogTrigger>
 
           <DialogPortal>
             <DialogOverlay class="fixed inset-0 bg-black/50 z-50" />
             <DialogContent
-              description="Add New Bookmark"
+              description="添加新书签"
               class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-bg border border-div rounded-lg p-6 w-full max-w-md z-50 max-h-[90vh] overflow-y-auto"
             >
               <DialogTitle class="text-lg font-semibold text-text mb-4">
-                Add New Bookmark
+                添加新书签
               </DialogTitle>
               <DialogDescription class="text-text-2 mb-6">
-                Add a new bookmark
+                添加一个新书签
               </DialogDescription>
               <form class="space-y-4" @submit.prevent="handleAddBookmark">
                 <div>
                   <label class="block text-sm font-medium text-text-2 mb-1">
-                    Name
+                    名称
                   </label>
                   <input
                     v-model="formData.name"
                     type="text"
                     required
                     class="w-full px-3 py-2 border border-div rounded-md bg-bg-alt text-text focus:border-primary outline-none"
-                    placeholder="Bookmark name"
+                    placeholder="书签名称"
                   />
                 </div>
 
                 <div>
                   <label class="block text-sm font-medium text-text-2 mb-1">
-                    Chord (2 letters)
+                    快捷键（2 个字母）
                   </label>
                   <input
                     v-model="formData.chord"
@@ -408,7 +408,7 @@ onUnmounted(() => {
                     v-if="isChordTaken(formData.chord)"
                     class="text-red-500 text-xs mt-1"
                   >
-                    This chord is already taken
+                    该快捷键已被占用
                   </p>
                 </div>
 
@@ -427,39 +427,39 @@ onUnmounted(() => {
 
                 <div>
                   <label class="block text-sm font-medium text-text-2 mb-1">
-                    Icon (UnoCSS class)
+                    图标（UnoCSS 类名）
                   </label>
                   <input
                     v-model="formData.icon"
                     type="text"
                     class="w-full px-3 py-2 border border-div rounded-md bg-bg-alt text-text focus:border-primary outline-none"
-                    placeholder="i-lucide:globe (optional)"
+                    placeholder="i-lucide:globe（可选）"
                   />
                 </div>
 
                 <div>
                   <label class="block text-sm font-medium text-text-2 mb-1">
-                    Custom SVG Icon
+                    自定义 SVG 图标
                   </label>
                   <textarea
                     v-model="formData.customSvg"
                     class="w-full px-3 py-2 border border-div rounded-md bg-bg-alt text-text focus:border-primary outline-none h-20 resize-none"
-                    placeholder="Paste SVG code here (optional)"
+                    placeholder="在此粘贴 SVG 代码（可选）"
                   />
                   <p class="text-xs text-text-2 mt-1">
-                    If provided, this will override the icon class
+                    如果提供，将覆盖图标类名
                   </p>
                 </div>
 
                 <div>
                   <label class="block text-sm font-medium text-text-2 mb-1">
-                    Color
+                    颜色
                   </label>
                   <input
                     v-model="formData.color"
                     type="text"
                     class="w-full px-3 py-2 border border-div rounded-md bg-bg-alt text-text focus:border-primary outline-none"
-                    placeholder="#3B82F6 (optional)"
+                    placeholder="#3B82F6（可选）"
                   />
                 </div>
 
@@ -469,14 +469,14 @@ onUnmounted(() => {
                     :disabled="!isFormValid()"
                     class="flex-1 bg-primary text-white py-2 px-4 rounded-md font-medium hover:opacity-80 disabled:opacity-50 disabled:cursor-not-allowed transition-opacity"
                   >
-                    Add Bookmark
+                    添加书签
                   </button>
                   <DialogClose as-child>
                     <button
                       type="button"
                       class="flex-1 bg-bg-alt text-text py-2 px-4 rounded-md font-medium border border-div hover:bg-bg-elv transition-colors"
                     >
-                      Cancel
+                      取消
                     </button>
                   </DialogClose>
                 </div>
@@ -548,14 +548,14 @@ onUnmounted(() => {
         >
           <button
             class="p-1 bg-bg-elv border border-div rounded hover:bg-bg-alt transition-colors"
-            title="Edit bookmark"
+            title="编辑书签"
             @click.stop="openEditDialog(bookmark)"
           >
             <i class="i-lucide:edit-2 w-3 h-3 text-text-2" />
           </button>
           <button
             class="p-1 bg-bg-elv border border-div rounded hover:bg-red-100 hover:text-red-600 transition-colors"
-            title="Delete bookmark"
+            title="删除书签"
             @click.stop="openDeleteDialog(bookmark)"
           >
             <i class="i-lucide:trash-2 w-3 h-3 text-text-2" />
@@ -572,28 +572,28 @@ onUnmounted(() => {
           class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-bg border border-div rounded-lg p-6 w-full max-w-md z-50 max-h-[90vh] overflow-y-auto"
         >
           <DialogTitle class="text-lg font-semibold text-text mb-4">
-            Edit Bookmark
+            编辑书签
           </DialogTitle>
           <DialogDescription class="text-text-2 mb-6">
-            Editing "{{ editingBookmark?.name }}"
+            正在编辑“{{ editingBookmark?.name }}”
           </DialogDescription>
           <form class="space-y-4" @submit.prevent="handleEditBookmark">
             <div>
               <label class="block text-sm font-medium text-text-2 mb-1">
-                Name
+                名称
               </label>
               <input
                 v-model="formData.name"
                 type="text"
                 required
                 class="w-full px-3 py-2 border border-div rounded-md bg-bg-alt text-text focus:border-primary outline-none"
-                placeholder="Bookmark name"
+                placeholder="书签名称"
               />
             </div>
 
             <div>
               <label class="block text-sm font-medium text-text-2 mb-1">
-                Chord (2 letters)
+                快捷键（2 个字母）
               </label>
               <input
                 v-model="formData.chord"
@@ -613,7 +613,7 @@ onUnmounted(() => {
                 v-if="isChordTaken(formData.chord, editingBookmark?.chord)"
                 class="text-red-500 text-xs mt-1"
               >
-                This chord is already taken
+                该快捷键已被占用
               </p>
             </div>
 
@@ -632,39 +632,37 @@ onUnmounted(() => {
 
             <div>
               <label class="block text-sm font-medium text-text-2 mb-1">
-                Icon (UnoCSS class)
+                图标（UnoCSS 类名）
               </label>
               <input
                 v-model="formData.icon"
                 type="text"
                 class="w-full px-3 py-2 border border-div rounded-md bg-bg-alt text-text focus:border-primary outline-none"
-                placeholder="i-lucide:globe (optional)"
+                placeholder="i-lucide:globe（可选）"
               />
             </div>
 
             <div>
               <label class="block text-sm font-medium text-text-2 mb-1">
-                Custom SVG Icon
+                自定义 SVG 图标
               </label>
               <textarea
                 v-model="formData.customSvg"
                 class="w-full px-3 py-2 border border-div rounded-md bg-bg-alt text-text focus:border-primary outline-none h-20 resize-none"
-                placeholder="Paste SVG code here (optional)"
+                placeholder="在此粘贴 SVG 代码（可选）"
               />
-              <p class="text-xs text-text-2 mt-1">
-                If provided, this will override the icon class
-              </p>
+              <p class="text-xs text-text-2 mt-1">如果提供，将覆盖图标类名</p>
             </div>
 
             <div>
               <label class="block text-sm font-medium text-text-2 mb-1">
-                Color
+                颜色
               </label>
               <input
                 v-model="formData.color"
                 type="text"
                 class="w-full px-3 py-2 border border-div rounded-md bg-bg-alt text-text focus:border-primary outline-none"
-                placeholder="#3B82F6 (optional)"
+                placeholder="#3B82F6（可选）"
               />
             </div>
 
@@ -674,14 +672,14 @@ onUnmounted(() => {
                 :disabled="!isFormValid()"
                 class="flex-1 bg-primary text-white py-2 px-4 rounded-md font-medium hover:opacity-80 disabled:opacity-50 disabled:cursor-not-allowed transition-opacity"
               >
-                Save Changes
+                保存更改
               </button>
               <DialogClose as-child>
                 <button
                   type="button"
                   class="flex-1 bg-bg-alt text-text py-2 px-4 rounded-md font-medium border border-div hover:bg-bg-elv transition-colors"
                 >
-                  Cancel
+                  取消
                 </button>
               </DialogClose>
             </div>
@@ -698,11 +696,10 @@ onUnmounted(() => {
           class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-bg border border-div rounded-lg p-6 w-full max-w-md z-50"
         >
           <DialogTitle class="text-lg font-semibold text-text mb-2">
-            Delete Bookmark
+            删除书签
           </DialogTitle>
           <DialogDescription class="text-text-2 mb-6">
-            Are you sure you want to delete "{{ deletingBookmark?.name }}"? This
-            action cannot be undone.
+            确定要删除“{{ deletingBookmark?.name }}”吗？ 此操作无法撤销。
           </DialogDescription>
 
           <div class="flex gap-3">
@@ -710,14 +707,14 @@ onUnmounted(() => {
               class="flex-1 bg-red-600 text-white py-2 px-4 rounded-md font-medium hover:bg-red-700 transition-colors"
               @click="handleDeleteBookmark"
             >
-              Delete
+              删除
             </button>
             <DialogClose as-child>
               <button
                 type="button"
                 class="flex-1 bg-bg-alt text-text py-2 px-4 rounded-md font-medium border border-div hover:bg-bg-elv transition-colors"
               >
-                Cancel
+                取消
               </button>
             </DialogClose>
           </div>

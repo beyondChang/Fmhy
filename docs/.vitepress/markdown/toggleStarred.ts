@@ -69,7 +69,7 @@ export function newBadgeDate(
 
 // Same hover card as the Recently Removed dates ("2 days ago" + full date).
 const newBadge = (date: string) =>
-  `<button type="button" class="new-badge" aria-label="New, added ${date}" v-tooltip="{ content: () => $removedDateTooltip('${date}'), html: true, triggers: $removedDateTriggers, autoHide: true, popperClass: 'new-badge-popper' }"><span class="new-badge-text">New</span></button>`
+  `<button type="button" class="new-badge" aria-label="新增，添加于 ${date}" v-tooltip="{ content: () => $removedDateTooltip('${date}'), html: true, triggers: $removedDateTriggers, autoHide: true, popperClass: 'new-badge-popper' }"><span class="new-badge-text">新增</span></button>`
 
 type InlineToken = NonNullable<
   ReturnType<MarkdownRenderer['parse']>[number]['children']

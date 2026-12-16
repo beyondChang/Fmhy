@@ -41,7 +41,11 @@ export const ICON_LINKS: IconLinkSpec[] = [
   { label: 'Discord', iconClass: 'i-carbon:logo-discord' },
   { label: 'GitHub', iconClass: 'i-carbon:logo-github' },
   { label: 'GitLab', iconClass: 'i-carbon:logo-gitlab', requireSlash: true },
-  { label: 'Source Code', iconClass: 'i-gravity-ui:code' },
+  {
+    label: 'Source Code',
+    tooltip: '源代码',
+    iconClass: 'i-gravity-ui:code'
+  },
   { label: 'Telegram', iconClass: 'i-mdi:telegram' },
   { label: 'Subreddit', tooltip: 'Reddit', iconClass: 'i-mdi:reddit' },
   { label: 'X', iconClass: 'i-carbon:logo-x' },
@@ -154,7 +158,7 @@ export const commitRef =
       ? formatCommitRef(commitStart)
       : 'dev'
 
-export const feedback = `<a href="/feedback" class="feedback-footer">Made with ❤</a>`
+export const feedback = `<a href="/feedback" class="feedback-footer">用 ❤ 制作</a>`
 
 export const socialLinks: DefaultTheme.SocialLink[] = [
   { icon: 'github', link: 'https://github.com/fmhy/edit' },
@@ -166,41 +170,41 @@ export const socialLinks: DefaultTheme.SocialLink[] = [
 ]
 
 export const nav: DefaultTheme.NavItem[] = [
-  { text: '📚 Beginners Guide', link: '/beginners-guide' },
-  { text: '📑 Changelog', link: '/posts/changelog-sites' },
+  { text: '📚 新手指南', link: '/beginners-guide' },
+  { text: '📑 更新日志', link: '/posts/changelog-sites' },
   {
-    text: '🛠️ Tools',
+    text: '🛠️ 工具',
     items: [
-      { text: '🔎 FMHY Search', link: '/posts/search' },
-      { text: '🚀 Startpage', link: '/startpage' },
+      { text: '🔎 FMHY 搜索', link: '/posts/search' },
+      { text: '🚀 起始页', link: '/startpage' },
       { text: '🇸 SearXNG', link: 'https://searx.fmhy.net/' },
       { text: '🛡️ SafeGuard', link: 'https://github.com/fmhy/FMHY-SafeGuard' },
       {
-        text: '🔖 Bookmarks',
+        text: '🔖 书签',
         link: 'https://github.com/mian196/fmhy-bookmarks-extension'
       },
-      { text: '🖥️ Selfhosting', link: '/other/selfhosting' }
+      { text: '🖥️ 自托管', link: '/other/selfhosting' }
     ]
   },
   {
-    text: '➕ More',
+    text: '➕ 更多',
     items: [
-      { text: '❓ FAQs', link: '/other/FAQ' },
-      { text: '🤝 Contributing', link: '/other/contributing' },
-      { text: '💬 Feedback', link: '/feedback' },
-      { text: '💾 Backups', link: '/other/backups' },
-      { text: '📖 Piracy Glossary', link: 'https://fluffle.cc/piracyglossary' },
+      { text: '❓ 常见问题', link: '/other/FAQ' },
+      { text: '🤝 参与贡献', link: '/other/contributing' },
+      { text: '💬 反馈', link: '/feedback' },
+      { text: '💾 备份', link: '/other/backups' },
+      { text: '📖 盗版术语表', link: 'https://fluffle.cc/piracyglossary' },
       {
         text: '🕊️ SFW FMHY',
         link: 'https://fmhy.vencat.dev/other/backups#sfw-instances'
       },
       {
-        text: '🏷️ FMHY Badge',
+        text: '🏷️ FMHY 徽章',
         link: 'https://jmcrafter26.github.io/badges/cozy/?search=fmhy'
       },
-      { text: '🎨 Wallpapers', link: '/other/wallpapers' },
+      { text: '🎨 壁纸', link: '/other/wallpapers' },
       {
-        text: '💡 Site Hunting',
+        text: '💡 寻找新站点',
         link: 'https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/find-new-sites/'
       }
     ]
@@ -209,55 +213,55 @@ export const nav: DefaultTheme.NavItem[] = [
 
 export const sidebar: DefaultTheme.Sidebar | DefaultTheme.NavItemWithLink[] = [
   {
-    text: '<span class="i-twemoji:books"></span> Beginners Guide',
+    text: '<span class="i-twemoji:books"></span> 新手指南',
     link: '/beginners-guide'
   },
   {
-    text: '<span class="i-twemoji:newspaper"></span> Posts',
+    text: '<span class="i-twemoji:newspaper"></span> 文章',
     link: '/posts'
   },
   {
-    text: '<span class="i-twemoji:light-bulb"></span> Contribute',
+    text: '<span class="i-twemoji:light-bulb"></span> 参与贡献',
     link: '/other/contributing'
   },
   {
-    text: 'Wiki',
+    text: '维基',
     collapsed: false,
     items: [
       {
-        text: '<span class="i-twemoji:name-badge"></span> Adblocking / Privacy',
+        text: '<span class="i-twemoji:name-badge"></span> 广告拦截 / 隐私',
         link: '/privacy'
       },
       {
-        text: '<span class="i-twemoji:robot"></span> Artificial Intelligence',
+        text: '<span class="i-twemoji:robot"></span> 人工智能',
         link: '/ai'
       },
       {
-        text: '<span class="i-twemoji:television"></span> Movies / TV / Anime',
+        text: '<span class="i-twemoji:television"></span> 电影 / 电视 / 动漫',
         link: '/video'
       },
       {
-        text: '<span class="i-twemoji:musical-note"></span> Music / Podcasts / Radio',
+        text: '<span class="i-twemoji:musical-note"></span> 音乐 / 播客 / 电台',
         link: '/audio'
       },
       {
-        text: '<span class="i-twemoji:video-game"></span> Gaming / Emulation',
+        text: '<span class="i-twemoji:video-game"></span> 游戏 / 模拟器',
         link: '/gaming'
       },
       {
-        text: '<span class="i-twemoji:green-book"></span> Books / Comics / Manga',
+        text: '<span class="i-twemoji:green-book"></span> 书籍 / 漫画 / 日漫',
         link: '/reading'
       },
       {
-        text: '<span class="i-twemoji:floppy-disk"></span> Downloading',
+        text: '<span class="i-twemoji:floppy-disk"></span> 下载',
         link: '/downloading'
       },
       {
-        text: '<span class="i-twemoji:cyclone"></span> Torrenting',
+        text: '<span class="i-twemoji:cyclone"></span> 种子下载',
         link: '/torrenting'
       },
       {
-        text: '<span class="i-twemoji:brain"></span> Educational',
+        text: '<span class="i-twemoji:brain"></span> 教育',
         link: '/educational'
       },
       {
@@ -269,67 +273,67 @@ export const sidebar: DefaultTheme.Sidebar | DefaultTheme.NavItemWithLink[] = [
         link: '/linux-macos'
       },
       {
-        text: '<span class="i-twemoji:globe-showing-asia-australia"></span> Non-English',
+        text: '<span class="i-twemoji:globe-showing-asia-australia"></span> 非英语',
         link: '/non-english'
       },
       {
-        text: '<span class="i-twemoji:file-folder"></span> Miscellaneous',
+        text: '<span class="i-twemoji:file-folder"></span> 杂项',
         link: '/misc'
       }
     ]
   },
   {
-    text: 'Tools',
+    text: '工具',
     collapsed: false,
     items: [
       {
-        text: '<span class="i-twemoji:laptop"></span> System Tools',
+        text: '<span class="i-twemoji:laptop"></span> 系统工具',
         link: '/system-tools'
       },
       {
-        text: '<span class="i-twemoji:card-file-box"></span> File Tools',
+        text: '<span class="i-twemoji:card-file-box"></span> 文件工具',
         link: '/file-tools'
       },
       {
-        text: '<span class="i-twemoji:paperclip"></span> Internet Tools',
+        text: '<span class="i-twemoji:paperclip"></span> 网络工具',
         link: '/internet-tools'
       },
       {
-        text: '<span class="i-twemoji:left-speech-bubble"></span> Social Media Tools',
+        text: '<span class="i-twemoji:left-speech-bubble"></span> 社交媒体工具',
         link: '/social-media-tools'
       },
       {
-        text: '<span class="i-twemoji:memo"></span> Text Tools',
+        text: '<span class="i-twemoji:memo"></span> 文本工具',
         link: '/text-tools'
       },
       {
-        text: '<span class="i-twemoji:alien-monster"></span> Gaming Tools',
+        text: '<span class="i-twemoji:alien-monster"></span> 游戏工具',
         link: '/gaming-tools'
       },
       {
-        text: '<span class="i-twemoji:camera"></span> Image Tools',
+        text: '<span class="i-twemoji:camera"></span> 图片工具',
         link: '/image-tools'
       },
       {
-        text: '<span class="i-twemoji:videocassette"></span> Video Tools',
+        text: '<span class="i-twemoji:videocassette"></span> 视频工具',
         link: '/video-tools'
       },
       {
-        text: '<span class="i-twemoji:speaker-high-volume"></span> Audio Tools',
+        text: '<span class="i-twemoji:speaker-high-volume"></span> 音频工具',
         link: '/audio#audio-tools'
       },
       {
-        text: '<span class="i-twemoji:red-apple"></span> Educational Tools',
+        text: '<span class="i-twemoji:red-apple"></span> 教育工具',
         link: '/educational#educational-tools'
       },
       {
-        text: '<span class="i-twemoji:man-technologist"></span> Developer Tools',
+        text: '<span class="i-twemoji:man-technologist"></span> 开发者工具',
         link: '/developer-tools'
       }
     ]
   },
   {
-    text: 'More',
+    text: '更多',
     collapsed: true,
     items: [
       meta.build.nsfw
@@ -339,15 +343,15 @@ export const sidebar: DefaultTheme.Sidebar | DefaultTheme.NavItemWithLink[] = [
           }
         : {},
       {
-        text: '<span class="i-twemoji:warning"></span> Unsafe Sites',
+        text: '<span class="i-twemoji:warning"></span> 不安全网站',
         link: '/unsafe'
       },
       {
-        text: '<span class="i-twemoji:wastebasket"></span> Recently Removed',
+        text: '<span class="i-twemoji:wastebasket"></span> 最近移除',
         link: '/recently-removed'
       },
       {
-        text: '<span class="i-twemoji:package"></span> Storage',
+        text: '<span class="i-twemoji:package"></span> 存储',
         link: '/storage'
       }
     ]

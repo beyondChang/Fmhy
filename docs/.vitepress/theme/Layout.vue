@@ -78,7 +78,8 @@ const interceptLink = (e: MouseEvent, link: HTMLAnchorElement): boolean => {
     e.stopPropagation()
     criticalTargetUrl.value = link.href
     criticalTitle.value =
-      badge.getAttribute('title')?.replace(/^Warning:\s*/, '') ?? 'Warning'
+      badge.getAttribute('title')?.replace(/^(?:Warning|警告)[:：]\s*/, '') ??
+      '警告'
     criticalNoteId.value = badgeId
     criticalContentHash.value = badgeHash
     const registered = getCriticalNote(badgeId)
@@ -317,7 +318,7 @@ onUnmounted(() => {
     </template>
     <template #home-features-before>
       <p class="text-center text-lg text-text-2 mb-2">
-        Or browse these pages
+        或浏览这些页面
         <span class="inline-block i-twemoji:sparkles" />
       </p>
     </template>

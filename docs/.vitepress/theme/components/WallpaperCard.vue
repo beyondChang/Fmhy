@@ -22,16 +22,16 @@ defineProps<{
     <div class="p-6">
       <img
         :src="desktop"
-        :alt="`${title} wallpaper preview`"
+        :alt="`${title} 壁纸预览`"
         class="aspect-[3/2] rounded-md object-cover"
         width="1080"
         height="1920"
       />
     </div>
     <div class="flex items-center gap-2 p-6">
-      <a :href="mobile" target="_blank">Mobile</a>
+      <a :href="mobile" target="_blank">移动端</a>
       <span class="text-text-2">•</span>
-      <a :href="desktop" target="_blank">Desktop</a>
+      <a :href="desktop" target="_blank">桌面端</a>
     </div>
   </div>
 </template>

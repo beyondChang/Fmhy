@@ -14,20 +14,20 @@ const props = defineProps<{
 }>()
 
 const prompts = [
-  'Make it count!',
-  'Leave some feedback for us!',
-  "We're all ears 🐰",
-  'Tell us what is missing in FMHY',
-  'Your thoughts matter to us 💡',
-  'Feedback is a gift 🎁',
-  'What do you think?',
-  'We appreciate your support 🙏',
-  'Help us make FMHY better 🤝',
-  'We need your help 👋',
-  'Your feedback is valuable 💯',
-  'So... what do you think?',
-  "We're always looking for ways to improve!",
-  'Your feedback is valuable and helps us make FMHY better.'
+  '认真填写哦！',
+  '给我们留下一些反馈吧！',
+  '我们洗耳恭听 🐰',
+  '告诉我们 FMHY 还缺少什么',
+  '你的想法对我们很重要 💡',
+  '反馈是一份礼物 🎁',
+  '你怎么看？',
+  '感谢你的支持 🙏',
+  '帮助我们让 FMHY 变得更好 🤝',
+  '我们需要你的帮助 👋',
+  '你的反馈很有价值 💯',
+  '那么……你怎么看？',
+  '我们一直在寻求改进的方法！',
+  '你的反馈很有价值，能帮助我们把 FMHY 做得更好。'
 ]
 
 function getPrompt() {
@@ -36,18 +36,18 @@ function getPrompt() {
 
 const messages = {
   suggestion: [
-    "We're glad you want to share your ideas!",
-    "We'll be happy to read your thoughts and incorporate them into our wiki!",
-    "Hello! We're glad you want to share your ideas!"
+    '很高兴你愿意分享自己的想法！',
+    '我们会很高兴阅读你的想法，并将其融入我们的 Wiki！',
+    '你好！很高兴你愿意分享自己的想法！'
   ],
   appreciation: [
-    'We appreciate your support!',
-    "We're always looking for ways to improve!.",
-    'Your feedback is valuable and helps us make FMHY better.'
+    '感谢你的支持！',
+    '我们一直在寻求改进的方法！',
+    '你的反馈很有价值，能帮助我们把 FMHY 做得更好。'
   ],
   other: [
-    "We're always looking for ways to improve!",
-    'Your feedback is valuable and helps us make FMHY better.'
+    '我们一直在寻求改进的方法！',
+    '你的反馈很有价值，能帮助我们把 FMHY 做得更好。'
   ]
 }
 
@@ -232,7 +232,7 @@ function selectType(type: FeedbackType['type']) {
 async function handleSubmit() {
   const cooldown = getRateLimitCooldown()
   if (cooldown > 0) {
-    error.value = `Too Many Requests. Try again in ${cooldown}s.`
+    error.value = `请求过于频繁，请在 ${cooldown} 秒后重试。`
     return
   }
 
@@ -264,7 +264,7 @@ async function handleSubmit() {
 
     const data = await response.json()
     if (!response.ok || data.error) {
-      error.value = data.message || data.error || 'Failed to send feedback'
+      error.value = data.message || data.error || '发送反馈失败'
       return
     }
     if (data.status === 'ok') {
@@ -272,8 +272,7 @@ async function handleSubmit() {
       success.value = true
     }
   } catch (err) {
-    error.value =
-      err instanceof Error ? err.message : 'An unexpected error occurred'
+    error.value = err instanceof Error ? err.message : '发生意外错误'
   } finally {
     loading.value = false
   }
@@ -281,11 +280,11 @@ async function handleSubmit() {
 
 const isCardShown = ref<boolean>(false)
 const helpfulText = props.heading
-  ? 'What do you think about this section?'
-  : 'What do you think about this page?'
+  ? '你觉得这个分区怎么样？'
+  : '你觉得这个页面怎么样？'
 const helpfulDescription = props.heading
-  ? 'Let us know how helpful this section is.'
-  : 'Let us know how helpful this page is.'
+  ? '告诉我们这个分区有多大帮助。'
+  : '告诉我们这个页面有多大帮助。'
 
 const prompt = computed(() => getPrompt())
 const message = computed(() => getMessage(feedback.type!))
@@ -344,9 +343,9 @@ const resetFeedback = () => {
           class="flex-grow flex items-start md:items-center gap-3 flex-col md:flex-row"
         >
           <div class="flex-grow">
-            <div class="font-semibold text-$vp-c-text-1">Got feedback?</div>
+            <div class="font-semibold text-$vp-c-text-1">有反馈？</div>
             <div class="text-sm text-$vp-c-text-2">
-              We'd love to know what you think about this page.
+              我们很想了解你对这个页面的看法。
             </div>
           </div>
           <div>
@@ -354,7 +353,7 @@ const resetFeedback = () => {
               class="bg-[#25262B] inline-block text-center rounded-full px-4 py-2.5 text-sm font-medium border-2 border-solid text-white border-$vp-c-divider"
               @click="toggleCard()"
             >
-              Share Feedback
+              分享反馈
             </button>
           </div>
         </div>
@@ -389,7 +388,7 @@ const resetFeedback = () => {
             <div class="flex items-center gap-3 mt-1">
               <button
                 class="bg-$vp-c-default-soft text-primary border-$vp-c-default-soft hover:border-primary inline-flex h-7 w-7 items-center justify-center rounded-md border-2 border-solid transition-all duration-300"
-                title="Back to options"
+                title="返回选项"
                 @click="goBackToOptions()"
               >
                 <span class="i-lucide:arrow-left w-4 h-4"></span>
@@ -402,22 +401,20 @@ const resetFeedback = () => {
           <p class="heading" v-text="message"></p>
           <div v-if="feedback.type === 'suggestion'" class="mb-2 text-sm">
             <p>
-              Please read the
-              <a :href="withBase('/other/contributing')">contribution guide</a>
-              before submitting your feedback, and be sure to include a link if
-              you want something added!
+              请先阅读
+              <a :href="withBase('/other/contributing')">贡献指南</a>
+              再提交反馈；如果你希望添加某些内容，请务必附上链接！
             </p>
           </div>
           <div
             v-if="error"
             class="error-msg mb-4 p-3 rounded-lg bg-red-900/20 border border-red-500/50 text-red-300 text-xs"
           >
-            <span class="font-bold">Error:</span>
+            <span class="font-bold">错误：</span>
             {{
               typeof error === 'string'
                 ? error
-                : (error as any).message ||
-                  'Failed to send feedback. Please try again.'
+                : (error as any).message || '发送反馈失败，请稍后重试。'
             }}
           </div>
           <div
@@ -435,7 +432,7 @@ const resetFeedback = () => {
             ></div>
             <button
               class="opacity-0 group-hover:opacity-100 transition-opacity p-1 hover:bg-$vp-c-default-soft rounded text-$vp-c-text-3 hover:text-red-400"
-              title="Remove selected line"
+              title="移除所选行"
               @click="clearSelectedLine"
             >
               <span class="i-lucide:trash-2 w-4 h-4"></span>
@@ -446,7 +443,7 @@ const resetFeedback = () => {
             v-model="feedback.message"
             autofocus
             class="font-sans bg-$vp-c-bg-alt text-$vp-c-text-2 w-full min-h-[100px] max-h-[400px] border border-$vp-c-divider rounded px-3 py-1.5 b-rd-4 border-2 border-solid resize-none overflow-y-auto"
-            placeholder="(e.g. What a lovely wiki!)"
+            placeholder="（例如：这个 Wiki 真不错！）"
             @input="handleInput"
           />
           <div class="flex items-center gap-2 mt-2 mb-2">
@@ -463,36 +460,34 @@ const resetFeedback = () => {
                 "
                 class="w-3.5 h-3.5"
               ></span>
-              {{
-                isSelectingLine ? 'Cancel Selection' : 'Select a line from page'
-              }}
+              {{ isSelectingLine ? '取消选择' : '从页面选择一行' }}
             </button>
             <span
               v-if="isSelectingLine"
               class="text-xs text-$vp-c-text-3 animate-pulse"
             >
-              Click any text on the page...
+              点击页面上的任意文本...
             </span>
           </div>
           <div class="mt-4 mb-1 text-sm font-semibold text-$vp-c-text-1">
-            Contact Info (Optional)
+            联系方式（可选）
           </div>
           <p class="desc mb-3">
-            Add your Discord handle or email address if you would like a
-            response, or if we need more information from you, otherwise join
-            our
+            如果你希望收到回复，或我们需要向你了解更多信息，请留下你的 Discord
+            用户名或邮箱；否则也可以加入我们的
             <a
               class="text-primary text-underline font-semibold"
               :href="withBase('/other/discord')"
             >
-              Discord.
+              Discord
             </a>
+            社区。
           </p>
           <input
             v-model="feedback.contact"
             type="text"
             class="bg-$vp-c-bg-alt text-$vp-c-text-2 w-full border border-$vp-c-divider rounded px-3 py-1.5 border-$vp-c-divider bg-$vp-c-bg-alt b-rd-4 border-2 border-solid"
-            placeholder="(e.g. Discord: username)"
+            placeholder="（例如：Discord: username）"
             @input="error = null"
           />
           <div class="flex flex-row gap-2 mt-4">
@@ -511,14 +506,14 @@ const resetFeedback = () => {
               "
               @click="handleSubmit()"
             >
-              {{ loading ? 'Sending...' : 'Send Feedback 📩' }}
+              {{ loading ? '发送中...' : '发送反馈 📩' }}
             </button>
           </div>
         </div>
         <div v-else class="text-center py-4">
-          <p class="heading mb-4">Thanks for your feedback!</p>
+          <p class="heading mb-4">感谢你的反馈！</p>
           <button class="btn btn-primary" @click="resetFeedback()">
-            Send Another Message
+            再发送一条消息
           </button>
         </div>
       </Transition>
