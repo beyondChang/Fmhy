@@ -1,2 +1,2 @@
-#### YTS / Yify Warning
-YTS / Yify has many fake copycat sites out there, make sure you're on one of the official domains before downloading anything. To be extra protected from fake sites, check out [FMHY SafeGuard](https://github.com/fmhy/FMHY-SafeGuard) and the [FMHY Filterlist](https://github.com/fmhy/FMHYFilterlist).
+#### YTS / Yify 警告
+YTS / Yify 有许多假的仿冒网站，下载任何内容前请确保你在官方域名之一上。要额外防范假站点，请查看 [FMHY SafeGuard](https://github.com/fmhy/FMHY-SafeGuard) 和 [FMHY Filterlist](https://github.com/fmhy/FMHYFilterlist)。

@@ -1,6 +1,6 @@
 ---
-title: Monthly Updates [March]
-description: March 2024 Updates
+title: 月度更新 [三月]
+description: 2024 年 3 月更新
 date: 2024-03-01
 next: false
 
@@ -12,100 +12,85 @@ footer: true
 <Post authors="nbats"/>
 
 :::info 
-These update threads only contain major updates. If you're interested
-in seeing all minor changes you can follow our
-[Commits Page](https://github.com/fmhy/FMHYedit/commits/main) on GitHub or
-[Updates Channel](https://redd.it/17f8msf) in Discord.
+这些更新帖只包含重大更新。如果你想查看所有细微改动，可以关注 GitHub 上的
+[提交页面](https://github.com/fmhy/FMHYedit/commits/main)或 Discord 中的
+[更新频道](https://redd.it/17f8msf)。
 :::
 
-### Wiki Updates
+### Wiki 更新
 
-- Added custom search engines (CSE) for
-  [Courses](https://cse.google.com/cse?cx=f7a118c70d0804fc4) and
-  [Fonts](https://cse.google.com/cse?cx=82154ebab193e493d).
+- 为[Courses](https://cse.google.com/cse?cx=f7a118c70d0804fc4)和[Fonts](https://cse.google.com/cse?cx=82154ebab193e493d)添加了自定义搜索引擎（CSE）。
 
-- Added a section for
-  [Productivity Tools](https://fmhy.net/misc#productivity-tools) in Useful
-  Sites.
+- 在 Useful Sites 中新增了
+  [Productivity Tools](https://fmhy.net/misc#productivity-tools) 板块。
 
-- Added a section for [File Recovery](https://fmhy.net/file-tools#file-recovery)
-  in File Tools.
+- 在 File Tools 中新增了 [File Recovery](https://fmhy.net/file-tools#file-recovery) 板块。
 
-- Added a section for
-  [Fingerprinting / Tracking](https://fmhy.net/privacy#fingerprinting-tracking)
-  in Privacy.
+- 在 Privacy 中新增了
+  [Fingerprinting / Tracking](https://fmhy.net/privacy#fingerprinting-tracking) 板块。
 
-- Added sections for
+- 在 Gaming 中新增了
   [Mario Kart](https://fmhy.net/gaming#mario-kart-tools) +
-  [Geometry Dash](https://fmhy.net/gaming#geometry-dash-tools) in
-  Gaming.
+  [Geometry Dash](https://fmhy.net/gaming#geometry-dash-tools) 板块。
 
-- Added a section for
-  [Crypto / Bitcoin](https://fmhy.net/misc#crypto-bitcoin) in Career.
+- 在 Career 中新增了
+  [Crypto / Bitcoin](https://fmhy.net/misc#crypto-bitcoin) 板块。
 
-- Added a section for [Raspberry Pi](https://fmhy.net/linux-macos#raspberry-pi) in
-  Linux.
+- 在 Linux 中新增了 [Raspberry Pi](https://fmhy.net/linux-macos#raspberry-pi) 板块。
 
-- Added sections for [Design Apps](https://fmhy.net/image-tools#design-apps) +
-  [Design Assets](https://fmhy.net/image-tools#free-assets) in Image Tools.
+- 在 Image Tools 中新增了 [Design Apps](https://fmhy.net/image-tools#design-apps) +
+  [Design Assets](https://fmhy.net/image-tools#free-assets) 板块。
 
-- Our Minecraft Server is now live. Click
-  **[here](https://fmhy.net/posts/minecraft-server)** to join.
+- 我们的 Minecraft 服务器现已上线。点击
+  **[这里](https://fmhy.net/posts/minecraft-server)**加入。
 
 ---
 
 ### Stars Added ⭐
 
-- Starred
-  [yet another music server](https://fmhy.net/audio#audio-downloading)
-  in Audio Downloading. Multi-site DDL (Deezer, Qobuz, Tidal, Spotify, YouTube,
-  FLAC).
+- 在 Audio Downloading 中加星标
+  [yet another music server](https://fmhy.net/audio#audio-downloading)。
+  多站点直接下载（Deezer、Qobuz、Tidal、Spotify、YouTube、FLAC）。
 
-- Starred [wrtn](https://fmhy.net/ai#online-chatbots) in Online Chatbots. No-limit
-  GPT-4; tell it to always talk in English.
+- 在 Online Chatbots 中加星标 [wrtn](https://fmhy.net/ai#online-chatbots)。无限制
+  GPT-4；让它始终用英语说话。
 
-- Starred
-  [M4UFree + YesMovies](https://fmhy.net/video#streaming-sites) in
-  Streaming. Both have huge libraries, fast 1080p, and have been around for over
-  a decade.
+- 在 Streaming 中加星标
+  [M4UFree + YesMovies](https://fmhy.net/video#streaming-sites)。
+  两者都有海量资源库、流畅 1080p，且已运营超过十年。
 
-- Starred [Poe](https://fmhy.net/ai#online-generators) in Image Generators. 100
-  SDXL and 100 Playground gens.
+- 在 Image Generators 中加星标 [Poe](https://fmhy.net/ai#online-generators)。100 次
+  SDXL 和 100 次 Playground 生成。
 
-- Starred
-  [Simply Optimized](https://fmhy.net/storage#minecraft-optimization-mods) in
-  Minecraft Optimization. Some prefer this to Fabulously Optimized.
+- 在 Minecraft Optimization 中加星标
+  [Simply Optimized](https://fmhy.net/storage#minecraft-optimization-mods)。
+  有些人比 Fabulously Optimized 更喜欢它。
 
-- Starred [SolidTorrents](https://fmhy.net/torrenting#aggregators) in
-  Torrent Aggregators.
+- 在 Torrent Aggregators 中加星标 [SolidTorrents](https://fmhy.net/torrenting#aggregators)。
 
-- Starred [MrGamingStreams](https://fmhy.net/video#live-tv-sports) in
-  Live TV. Fast streams, nice UI, no ads.
+- 在 Live TV 中加星标 [MrGamingStreams](https://fmhy.net/video#live-tv-sports)。播放流畅，界面漂亮，无广告。
 
-- Starred [720pier](https://fmhy.net/video#sports-streaming) in
-  Sports Streaming. Sport replay torrents.
+- 在 Sports Streaming 中加星标 [720pier](https://fmhy.net/video#sports-streaming)。体育赛事回放种子。
 
-- Starred
-  [Enhancer for YT](https://fmhy.net/social-media-tools#youtube-customization)
-  in YouTube Customization. YouTube enhancement extension.
+- 在 YouTube Customization 中加星标
+  [Enhancer for YT](https://fmhy.net/social-media-tools#youtube-customization)。
+  YouTube 增强扩展。
 
-- Starred [RatS](https://fmhy.net/video#tracking-discovery) in
-  Tracking / Discovery. Sync media ratings between sites.
+- 在 Tracking / Discovery 中加星标 [RatS](https://fmhy.net/video#tracking-discovery)。
+  在网站之间同步媒体评分。
 
 ---
 
-### Things Removed
+### 已移除
 
-- Removed Vendetta from Android as the devs have
-  [shut it down](https://i.imgur.com/F4o2ela.png).
+- 从 Android 中移除了 Vendetta，因为开发者已
+  [关闭它](https://i.imgur.com/F4o2ela.png)。
 
-- Removed TTV LOL as it stopped working.
+- 移除了 TTV LOL，因为它停止工作了。
 
-- Unstarred bypass.vip and FastForward as they
-  [don't work as well](https://i.imgur.com/EMRcqX6.png) as they used to.
+- 取消 bypass.vip 和 FastForward 的星标，因为它们
+  [不如以前好用](https://i.imgur.com/EMRcqX6.png)。
 
-- Unstarred Claude in chatbots as it requires email + phone number and doesn't
-  give as good results as it used to.
+- 取消 chatbots 中 Claude 的星标，因为它需要邮箱 + 电话号码，且结果不如以前好。
 
-- Unstarred Harmonoid as it's no longer being updated and has 100+ issues on
-  GitHub.
+- 取消 Harmonoid 的星标，因为它不再更新且在 GitHub 上有 100+ 个问题。

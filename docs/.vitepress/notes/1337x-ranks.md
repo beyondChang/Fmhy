@@ -1,8 +1,8 @@
-#### 1337x Ranks
+#### 1337x 等级
 
-* ⬛ Black - Administrators
-* 🟩 Green - Moderators
-* 🟦 Blue - VIP Uploaders (Very Trusted)
-* 🟨 Yellow - Uploaders (Trusted)
-* 🟥 Red - Trial Uploaders
-* ⬜ Grey - Users
+* ⬛ Black - 管理员
+* 🟩 Green - 版主
+* 🟦 Blue - VIP 上传者（高度信任）
+* 🟨 Yellow - 上传者（信任）
+* 🟥 Red - 试用上传者
+* ⬜ Grey - 用户

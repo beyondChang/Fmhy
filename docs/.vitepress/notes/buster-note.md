@@ -1,7 +1,7 @@
-#### Buster Note
+#### Buster 提示
 
-The client app simulates user interactions which greatly improves the success rate of Buster. You can download the app through the extension's options page, or from the link below:
+该客户端应用会模拟用户交互，从而大大提高 Buster 的成功率。你可以通过扩展的选项页面，或从下方链接下载该应用：
 
 https://github.com/dessant/buster-client
 
-The app is available for Windows, Linux, and macOS.
+该应用适用于 Windows、Linux 和 macOS。

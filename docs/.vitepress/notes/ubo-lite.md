@@ -1,3 +1,3 @@
 #### uBlock Origin Lite
 
-uBlock Origin's lite version **does not** block content/ads as effectively as the complete version of uBlock Origin. We recommend that users choose browsers (**that support the Complete Version of uBlock Origin**).
+uBlock Origin 的精简版**无法**像完整版 uBlock Origin 那样有效地拦截内容/广告。我们建议用户选择浏览器（**支持完整版 uBlock Origin 的浏览器**）。

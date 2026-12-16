@@ -241,6 +241,51 @@ export default defineConfig({
           replacement: fileURLToPath(
             new URL('./theme/components/VPSocialLink.vue', import.meta.url)
           )
+        },
+        {
+          find: /^.*VPNavBarMenu\.vue$/,
+          replacement: fileURLToPath(
+            new URL('./theme/components/i18n/VPNavBarMenu.vue', import.meta.url)
+          )
+        },
+        {
+          find: /^.*VPSidebar\.vue$/,
+          replacement: fileURLToPath(
+            new URL('./theme/components/i18n/VPSidebar.vue', import.meta.url)
+          )
+        },
+        {
+          find: /^.*VPSidebarItem\.vue$/,
+          replacement: fileURLToPath(
+            new URL(
+              './theme/components/i18n/VPSidebarItem.vue',
+              import.meta.url
+            )
+          )
+        },
+        {
+          find: /^.*VPNavBarHamburger\.vue$/,
+          replacement: fileURLToPath(
+            new URL(
+              './theme/components/i18n/VPNavBarHamburger.vue',
+              import.meta.url
+            )
+          )
+        },
+        {
+          find: /^.*VPDocFooter\.vue$/,
+          replacement: fileURLToPath(
+            new URL('./theme/components/i18n/VPDocFooter.vue', import.meta.url)
+          )
+        },
+        {
+          find: /^.*VPNavBarExtra\.vue$/,
+          replacement: fileURLToPath(
+            new URL(
+              './theme/components/i18n/VPNavBarExtra.vue',
+              import.meta.url
+            )
+          )
         }
       ]
     },
@@ -339,6 +384,29 @@ export default defineConfig({
   markdown: {
     emoji: { defs },
     codeCopyButtonTitle: '复制代码',
+    anchor: {
+      permalink: (slug, _opts, state) => {
+        const tokens: any[] = (state as any).tokens
+        const Token = (state as any).Token
+        const headingIdx = tokens.findIndex(
+          (t, i) =>
+            t.type === 'heading_open' &&
+            t.attrGet?.('id') === slug &&
+            tokens[i + 1]?.children
+        )
+        if (headingIdx < 0) return
+        const title = tokens[headingIdx + 1].content || ''
+        const open = new Token('link_open', 'a', 1)
+        open.attrSet('class', 'header-anchor')
+        open.attrSet('href', `#${slug}`)
+        open.attrSet('aria-label', `永久链接到“${title}”`)
+        const symbol = new Token('html_inline', '', 0)
+        symbol.content = '&ZeroWidthSpace;'
+        symbol.meta = { isPermalinkSymbol: true }
+        const close = new Token('link_close', 'a', -1)
+        tokens[headingIdx + 1].children.unshift(open, symbol, close)
+      }
+    },
     container: {
       tipLabel: '提示',
       infoLabel: '信息',

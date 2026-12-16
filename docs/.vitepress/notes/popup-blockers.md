@@ -1,7 +1,7 @@
-#### Popup Blockers Note
+#### 弹窗拦截器提示
 
-uBlock Origin does include a popup blocking option, but dedicated popup blockers can still be helpful to users who want more strict blocking and control.
+uBlock Origin 确实包含一个弹窗拦截选项，但对于想要更严格拦截和控制的用户，专用的弹窗拦截器仍可能有助。
 
-- Advanced Modes: Multiple settings ranging from standard blocking to aggressive interception of all new tabs, windows, and forced redirects.
+- 高级模式：多种设置，从标准拦截到主动拦截所有新标签页、窗口和强制跳转。
 
-- Whitelisting: Per-site filtering and customized profiles for specific domains.
+- 白名单：针对特定域名的按站点过滤和自定义配置。

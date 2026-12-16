@@ -1,3 +1,3 @@
 #### Bookmarkeddit
 
-This also extends the number of saved posts you can view (Reddit caps at 1000 by default).
+这还扩展了你可以查看的已保存帖子数量（Reddit 默认上限为 1000）。

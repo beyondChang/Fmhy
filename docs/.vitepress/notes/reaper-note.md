@@ -1,3 +1,3 @@
-#### Reaper Note
+#### Reaper 提示
 
-Reaper asks you to buy it after 60 days, but you can just close the popup and keep using it for free.
+Reaper 在 60 天后会要求你购买它，但你只需关闭弹窗即可继续免费使用。

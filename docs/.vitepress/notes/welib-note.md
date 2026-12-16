@@ -1,3 +1,3 @@
-#### WeLib Note
+#### WeLib 提示
 
-WeLib is *not* connected to Anna's Archive, they simply mirror Anna's content onto their own site that has a different UI. It is not updated as often, and they don't share their codebase improvements publicly, so they aren't endorsed by Anna's themselves.
+WeLib *并非*与 Anna's Archive 有关联，他们只是将 Anna 的内容镜像到自己的网站上，界面有所不同。它更新不那么频繁，而且他们不会公开分享其代码库的改进，因此并未得到 Anna 本人的认可。

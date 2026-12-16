@@ -59,7 +59,7 @@ export const headersPlugin = (md: MarkdownRenderer) => {
     const level = tokens[idx].tag.slice(1)
     if (
       !titles.includes(env.frontmatter.title) ||
-      env.frontmatter.title === 'Recently Removed Sites' ||
+      env.frontmatter.title === '最近移除' ||
       level !== '2'
     )
       return result

@@ -1,3 +1,3 @@
-#### Pixeldrain Bypass Note
+#### Pixeldrain Bypass 提示
 
-If this tool redirects you to the main gamedrive.org site, it may be undergoing maintenance or be down.
+如果此工具将你跳转到主站 gamedrive.org，则该站可能正在维护或已下线。

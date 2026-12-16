@@ -1,2 +1,2 @@
-#### Sanet Warning
-Note that Sanet has been known to host unsafe things like KMS Matrix, so it's best to avoid it for software and games.
+#### Sanet 警告
+请注意，Sanet 已知托管不安全的内容，如 KMS Matrix，所以对于软件和游戏最好避免使用它。

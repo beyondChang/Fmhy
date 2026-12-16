@@ -1,3 +1,3 @@
-#### Better Reasoning
+#### 更好的推理
 
-To get better reasoning, switch to "Thinking Mode".
+要获得更好的推理效果，请切换到 "Thinking Mode"。

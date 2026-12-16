@@ -1,5 +1,5 @@
-#### IRC Highway Note
+#### IRC Highway 提示
 
-To request a book run: `@request [author] [title]` - Requests without both `[author]` and `[title]` are deleted.
+请求一本书请运行：`@request [author] [title]` - 不同时包含 `[author]` 和 `[title]` 的请求会被删除。
 
-To view request status and rules run: `@request-list`
+查看请求状态和规则请运行：`@request-list`

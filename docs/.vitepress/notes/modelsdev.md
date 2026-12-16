@@ -1,3 +1,3 @@
-Models dev Note
+Models dev 提示
 
-Providers listed on this site are not stringently vetted some have been accused of data harvesting, providing access to different models than what you pay for, etc. DYOR
+本网站列出的提供者未经严格审核，有些被指控收集数据、提供与你付费不符的模型等。DYOR

@@ -1,6 +1,6 @@
 ---
-title: Why We're Here 🤍
-description: Help Heal
+title: 我们为何在这里 🤍
+description: 帮助疗愈
 date: 2025-09-11
 next: false
 
@@ -11,20 +11,20 @@ footer: true
 
 <Post authors="nbats" />
 
-People always want to know what the point of life is. Why are they on earth? What are we doing here? What's our purpose? *What's the point?*
+人们总想知道人生的意义是什么。他们为什么来到这世上？我们在这里做什么？我们的目标是什么？*意义何在？*
 
-For most of my life, I didn't really have any answer, but as I got older, I realized, things weren't about me. I took a step back, and recognized a much bigger picture we're all a part of, and I now know exactly why we're here on earth.
+我生命中的大部分时间都没有真正的答案，但随着年龄增长，我意识到，事情并不都是关于我自己。我退后一步，认识到我们都是其中一部分的更大图景，现在我清楚地知道我们为什么来到这个世界上。
 
-As a human, you have a powerful ability, to calm, heal, and help those around you. You have the ability to protect both the people in our world, and the planet itself from harm and distress.  
+作为一个人，你拥有强大的能力，可以安抚、疗愈并帮助你周围的人。你有能力保护我们世界中的人们和这颗星球本身，使其免受伤害与困扰。  
 
-I know there is a huge amount of pain in our world, a lot of anger, a lot of sadness, and believe me when I say, I share the same feelings. However I believe it's important that we each learn to ***harness that energy into things that are positive and kind***, not negative or evil.
+我知道我们的世界中有巨大的痛苦、许多愤怒、许多悲伤，相信我，我也有同样的感受。但我相信，我们每个人都应该学会***将那种能量引导到积极和善良的事情上***，而不是消极或邪恶的事情。
 
-Remember that a lot of who you are, is your ability to experience things outside of yourself, *including other humans.* They are a direct and immediate part of your own reality. Treat their struggles and woes as if they were your own, don't leave people behind, don't leave people unloved. As frustrating as the world can be, it is worth protecting, it is worth loving, it is worth healing together.
+请记住，你的很大一部分，是你体验自身之外事物的能力，*包括其他人类。*他们是你自身现实直接而即时的一部分。把他们的挣扎和痛苦当作自己的一样对待，不要抛下任何人，不要让任何人失去关爱。尽管世界可能令人沮丧，但它值得保护，值得去爱，值得一起疗愈。
 
 ***
 
-* *"Life is a beautiful, magnificent thing, even to a jellyfish... The trouble is you won't fight. You've given in, continually dwelling on sickness and death. But there's something just as inevitable as death, and that's life. Life, life, life. Think of all the power that's in the universe, moving the earth, growing the trees. That's the same power within you if you only have the courage and the will to use it."* - Charlie Chaplin, Limelight 1952
+* *"生命是美丽而壮丽的事物，即使对一只水母也是如此……麻烦在于你不去抗争。你已经屈服了，不断纠结于疾病与死亡。但有某种东西和死亡一样不可避免，那就是生命。生命，生命，生命。想想宇宙中包含的所有力量，推动地球运转，让树木生长。只要你有勇气和意志去运用它，那股力量就在你体内。"* —— Charlie Chaplin，《Limelight》1952
 
-* *"The wise man beholds all beings in the Self, and the Self in all beings; for that reason, he does not hate anyone."* - Isa Upanishad
+* *"智者于自我中见一切众生，于一切众生中见自我；因此，他不憎恨任何人。"* —— Isa Upanishad
 
 https://redd.it/1ne7y9e

@@ -120,7 +120,7 @@ export function replaceNoteLink(md: MarkdownRenderer) {
 
         const rendered = md.render(content)
         const props = title ? `title="${title.replace(/"/g, '&quot;')}"` : ''
-        const footer = `<div class="mt-2 text-right opacity-50 text-xs"><a class="tooltip-source-link" href="${href}">Source</a></div>`
+        const footer = `<div class="mt-2 text-right opacity-50 text-xs"><a class="tooltip-source-link" href="${href}">来源</a></div>`
         if (item.critical) {
           const slashList = SLASH_LIST_PAGES.has(state.env?.relativePath ?? '')
           for (const k of findGuardedLinks(children, i, slashList)) {

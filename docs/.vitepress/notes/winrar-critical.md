@@ -1,2 +1,2 @@
-#### WinRAR Warning
-WinRAR does not auto-update, and because it had a remote code execution vulnerability in the past, you should make sure you've manually updated **to 7.13 or later** to be safe.
+#### WinRAR 警告
+WinRAR 不会自动更新，而且由于它过去曾有远程代码执行漏洞，你应确保已手动更新**至 7.13 或更高版本**以确保安全。

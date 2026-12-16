@@ -1,3 +1,3 @@
-#### LiveContainer Note
+#### LiveContainer 提示
 
-Use LiveContainer+Sidestore.ipa not LiveContainer.ipa
+请使用 LiveContainer+Sidestore.ipa，而不是 LiveContainer.ipa

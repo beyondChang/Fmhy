@@ -185,14 +185,14 @@ const FILES_TO_IGNORE_LINK_SEPARATOR_CHECK = [
   'docs/unsafe.md'
 ]
 const ALLOWED_LINK_CHARS = new Set([
-  ...'/-,(&>:|*!.?;_+#►▷',
+  ...'/-,(&>:|*!.?;_+#►▷，。、；：（）【】《》“”‘’',
   '⭐',
   '🌐',
   '🌟',
   '↪️'
 ])
 const ALLOWED_LINK_WORDS_REGEX = new RegExp(
-  `(?:^|[^a-zA-Z0-9])(?:${'or and a an the use using via with in on at by to for from check see try requires including includes that this here your our of about their join getting most like every being mostly highly up we optionally these linux mac macos windows android ios web desktop mobile firefox chrome'.split(' ').join('|')})$`,
+  `(?:^|[^a-zA-Z0-9])(?:${'or and a an the use using via with in on at by to for from check see try requires including includes that this here your our of about their join getting most like every being mostly highly up we optionally these linux mac macos windows android ios web desktop mobile firefox chrome 使用 使用于 用于 通过 使用 查看 参阅 参见 需要 需 可用 适用于 配合 以及 或者 和 与 及 等 更多 例如 包括 下载 访问 打开 加入 关注 获取 搜索 适用于 支持 提供 相关 详细 具体 点击 这里 它们 其 该 此 这 那 的 了 是 在 有 不 也 都 并 而'.split(' ').join('|')})$`,
   'i'
 )
 const ALLOWED_REPEATED_WORDS = new Set('puyo duran agar hocus'.split(' '))

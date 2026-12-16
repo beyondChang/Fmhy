@@ -1,3 +1,3 @@
-#### CinebyTV Note
+#### CinebyTV 提示
 
-Note that neither CinebyTV nor Cineby (gdn) is affiliated with the original Cineby site.
+请注意，CinebyTV 和 Cineby (gdn) 都与原始 Cineby 站点无关。

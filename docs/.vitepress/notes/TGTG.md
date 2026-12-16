@@ -1,5 +1,5 @@
-#### Too Good To Go Note
+#### Too Good To Go 提示
 
-Remember to always check what the food is actually like wherever you're buying from (using Google Maps or something similar).
+无论在哪里购买，都要记得查看食物的真实评价（使用 Google Maps 或类似工具）。
 
-It's also generally best to stick to places with 4 stars or higher.
+通常最好坚持选择 4 星或以上的商家。

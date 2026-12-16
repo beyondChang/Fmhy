@@ -1,3 +1,3 @@
 #### Bypass FREEdlink
 
-You still need to bypass Cloudflare captcha by yourself. This only bypasses timer on single downloads. You may still need to wait normal time to download another file which is enforced from server-side.
+你仍然需要自己绕过 Cloudflare 验证码。这只能绕过单次下载的计时器。你可能仍需等待正常时间才能下载另一个文件，这是服务器端强制要求的。

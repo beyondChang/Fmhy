@@ -1,6 +1,6 @@
 ---
-title: Public Discord Server
-description: Our new space to chat in.
+title: 公共 Discord 服务器
+description: 我们新的聊天空间。
 date: 2023-10-24
 next: false
 
@@ -11,4 +11,4 @@ footer: true
 
 <Post authors="nbats" />
 
-# Public URL: /other/discord
+# 公共 URL：/other/discord

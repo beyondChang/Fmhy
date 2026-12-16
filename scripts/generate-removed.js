@@ -879,7 +879,7 @@ async function generateRemovedSites() {
     const page = categoryForFile(site.file)
     if (!byPage.has(page)) byPage.set(page, new Map())
     const sections = byPage.get(page)
-    const major = site.section[0] || 'Unsectioned'
+    const major = site.section[0] || '未分类'
     const minor = site.section.slice(1).join(' › ')
     if (!sections.has(major)) sections.set(major, new Map())
     const subsections = sections.get(major)
@@ -903,13 +903,13 @@ async function generateRemovedSites() {
   // Generate Markdown
   let output = ''
   output += `<!-- search-exclude -->\n`
-  output += `This page lists sites that were removed from the wiki in the last ${DAYS} days. This helps you find sites that may have gone down or were moved.\n\n`
+  output += `本页列出最近 ${DAYS} 天内从维基中移除的站点。方便你查找可能已下线或已迁移的站点。\n\n`
   output += `> [!TIP]\n`
-  output += `> For more information about why a site was removed, feel free to join our [Discord](/other/discord).\n`
+  output += `> 想了解站点被移除的更多信息，欢迎加入我们的 [Discord](/other/discord)。\n`
   output += `<!-- /search-exclude -->\n\n`
 
   if (sortedRemoved.length === 0) {
-    output += `No sites were removed in the last ${DAYS} days.\n`
+    output += `最近 ${DAYS} 天内没有站点被移除。\n`
   } else {
     for (const [page, sections] of [...byPage].sort(([a], [b]) =>
       a.localeCompare(b)

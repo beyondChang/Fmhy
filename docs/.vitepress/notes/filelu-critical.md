@@ -1,2 +1,2 @@
-#### Filelu Warning
-According to their FAQ, you must log in to your account at least once every 180 days to prevent your account and its files being deleted.
+#### Filelu 警告
+根据其常见问题解答，你必须至少每 180 天登录一次账户，以防止账户及其文件被删除。

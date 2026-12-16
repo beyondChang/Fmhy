@@ -1,3 +1,3 @@
-#### Driver Note
+#### 驱动提示
 
-Only install the drivers you actually need. Don't install new drivers all at once, as this could lead to things breaking, especially system audio.
+只安装你实际需要的驱动。不要一次性安装所有新驱动，因为这可能导致出问题，尤其是系统音频。

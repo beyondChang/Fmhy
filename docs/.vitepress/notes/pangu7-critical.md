@@ -1,4 +1,4 @@
-#### Pangu7 Warning
-Do NOT install in a dark location, you will bootloop.
+#### Pangu7 警告
+请勿安装在深色位置，否则会进入引导循环。
 
-Source: https://ios.cfw.guide/installing-pangu7/?tab=windows
+来源：https://ios.cfw.guide/installing-pangu7/?tab=windows

@@ -1,6 +1,6 @@
 ---
-title: Monthly Updates [April]
-description: April 2023 updates.
+title: 月度更新 [四月]
+description: 2023 年 4 月更新。
 date: 2023-04-01
 next: false
 
@@ -12,71 +12,57 @@ footer: true
 <Post authors="nbats"/>
 
 :::info
-These update threads only contain major updates. If you're interested
-in seeing all minor changes you can follow our
-[Commits Page](https://github.com/fmhy/FMHYedit/commits/main) on GitHub or
-[Updates Channel](https://redd.it/17f8msf) in Discord.
+这些更新帖只包含重大更新。如果你想查看所有细微改动，可以关注我们在 GitHub 上的
+[提交页面](https://github.com/fmhy/FMHYedit/commits/main)或 Discord 中的
+[更新频道](https://redd.it/17f8msf)。
 :::
 
-### Wiki Updates
+### Wiki 更新
 
-- Added
-  [🤖 Artificial Intelligence](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/ai)
-  section.
+- 新增
+  [🤖 人工智能](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/ai)
+  板块。
 
-- Added Optimization, Tabletop, and Git Gud subsections in
-  [Gaming](/gaming/#gaming-tools).
+- 在[Gaming](/gaming/#gaming-tools)中新增 Optimization、Tabletop 和 Git Gud 子板块。
 
-- Split [Language Learning](/educational/#language-learning) into
-  subsections.
+- 将[语言学习](/educational/#language-learning)拆分为多个子板块。
 
-- Split [Shopping](/misc/#shopping) into subsections.
+- 将[Shopping](/misc/#shopping)拆分为多个子板块。
 
-- Split the learning portion of [Dev Tools](/developer-tools/) into subsections.
+- 将[Dev Tools](/developer-tools/)的学习部分拆分为多个子板块。
 
-- Added Art Education section to [Image Tools](/image-tools/#art-education).
+- 在[Image Tools](/image-tools/#art-education)中新增 Art Education 板块。
 
-- Added NoFap section to NSFW to save souls.
+- 在 NSFW 中新增 NoFap 板块，以拯救灵魂。
 
-- Added [New Headers](https://imgur.com/a/YXWUZun) to the subreddit.
+- 为 subreddit 添加了[新页眉](https://imgur.com/a/YXWUZun)。
 
 ---
 
 ### Stars Added ⭐
 
-- Starred [ChatPDF](/ai/#ai-chatbots) in AI Chatbots. AI that turns any book
-  into a chatbot.
+- 在 AI Chatbots 中加星标 [ChatPDF](/ai/#ai-chatbots)。这款 AI 能把任何一本书变成聊天机器人。
 
-- Starred [Foogle](/video/#drives--directories) in Video Download.
-  Fast, single-click video downloads.
+- 在 Video Download 中加星标 [Foogle](/video/#drives--directories)。快速、单击即可下载视频。
 
-- Starred [JustChill](/video/#dedicated-hosts) in Streaming Sites.
-  Nice UI, fast 1080p.
+- 在 Streaming Sites 中加星标 [JustChill](/video/#dedicated-hosts)。界面漂亮，1080p 播放流畅。
 
-- Starred [movie-web](/video/#multi-hosts) in Streaming Sites. Nice UI,
-  fast 1080p.
+- 在 Streaming Sites 中加星标 [movie-web](/video/#multi-hosts)。界面漂亮，1080p 播放流畅。
 
-- Starred [Primewire](/video/#multi-hosts) in Streaming Sites.
-  Primewire has started adding links to pirated content again.
+- 在 Streaming Sites 中加星标 [Primewire](/video/#multi-hosts)。Primewire 又开始添加盗版内容链接了。
 
-- Starred [Wotaku](https://wotaku.pages.dev/) in Indexes. Awesome Japanese
-  piracy index.
+- 在 Indexes 中加星标 [Wotaku](https://wotaku.pages.dev/)。很棒的日本盗版资源索引。
 
-- Starred [RLSLOAD](/downloading/#software-sites) in Software Sites.
-  Software site with single-click downloads.
+- 在 Software Sites 中加星标 [RLSLOAD](/downloading/#software-sites)。支持单击下载的网站。
 
-- Starred [Flameshot](/image-tools/#screenshot-tools) in Screenshot Tools. Some
-  people like this more than ShareX.
+- 在 Screenshot Tools 中加星标 [Flameshot](/image-tools/#screenshot-tools)。有些人比 ShareX 更喜欢它。
 
 ---
 
-### Things Removed
+### 已移除
 
-- Removed FTUApps. FTU got caught with [malware](https://redd.it/120xk62) by
-  /r/Piracy.
+- 移除了 FTUApps。FTU 被 /r/Piracy 查出含有[恶意软件](https://redd.it/120xk62)。
 
-- Removed star from FileCR. They added new anti-adblock measures recently, and
-  adblock defenders are no longer working for many users.
+- 移除了 FileCR 的星标。他们最近加入了新的反广告拦截措施，广告拦截防护对许多用户已不再有效。
 
-- Removed anti-anti-copy userscript. Script enables F7 "Caret Browsing mode"
-  without telling the user it's been enabled, or how to turn it off.
+- 移除了 anti-anti-copy 用户脚本。该脚本会在不告知用户已启用的情况下启用 F7“插入符号浏览模式”，也不说明如何关闭。

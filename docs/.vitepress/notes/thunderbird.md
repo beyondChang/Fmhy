@@ -1,5 +1,5 @@
-#### Thunderbird Notifications
+#### Thunderbird 通知
 
-To get real-time notifications:
+要获取实时通知：
 
-Press the three lines in the top left corner -> select the account you want to configure -> select `Manage Folders` -> select the folder you want from below. You can then select inbox and enable push. (Notifications must be enabled).
+按左上角的三条横线 -> 选择你要配置的账号 -> 选择 `Manage Folders` -> 从下方选择你想要的文件夹。然后你可以选择收件箱并启用推送。（必须启用通知）。

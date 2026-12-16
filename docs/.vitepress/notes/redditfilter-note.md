@@ -1,3 +1,3 @@
-#### RedditFilter Note
+#### RedditFilter 提示
 
-Go to `Settings` -> `Feed Filter` and untoggle `Promoted` to not see ads. You can also untoggle `Recommended` to hide AI suggestions.
+进入 `Settings` -> `Feed Filter` 并取消切换 `Promoted` 以不看到广告。你也可以取消切换 `Recommended` 以隐藏 AI 建议。

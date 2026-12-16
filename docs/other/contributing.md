@@ -1,6 +1,6 @@
 ---
-title: Contributing
-description: How to contribute to the project.
+title: 参与贡献
+description: 如何为本项目做贡献。
 next: false
 prev: false
 ---

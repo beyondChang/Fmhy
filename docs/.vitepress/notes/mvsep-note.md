@@ -1,3 +1,3 @@
-#### MVSEP Note
+#### MVSEP 提示
 
-Register to get .wav and .flac output, and lower queue times.
+注册以获得 .wav 和 .flac 输出，以及更短的队列时间。

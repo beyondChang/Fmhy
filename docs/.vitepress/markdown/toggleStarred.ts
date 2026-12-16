@@ -17,7 +17,7 @@
 import type { MarkdownRenderer } from 'vitepress'
 import { readFileSync } from 'node:fs'
 
-const excluded = ['Beginners Guide']
+const excluded = ['新手指南']
 const starredMarkers = [':star:', ':glowing-star:', '⭐', '🌟']
 const indexMarkers = ['🌐', ':globe_with_meridians:', ':globe-with-meridians:']
 

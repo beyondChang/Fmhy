@@ -1,3 +1,3 @@
-#### Neocities Note
+#### Neocities 提示
 
-Note that the free tier has limited file types and can't fetch to external sites.
+请注意，免费层级只有有限的文件类型，且无法获取外部站点。

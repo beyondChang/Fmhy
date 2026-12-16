@@ -26,12 +26,12 @@ export async function generateFeed(config: SiteConfig): Promise<void> {
   const feed: Feed = new Feed({
     id: meta.hostname,
     link: meta.hostname,
-    title: 'FMHY blog',
+    title: 'FMHY 博客',
     description: meta.description,
-    language: 'en-US',
+    language: 'zh-CN',
     image: 'https://github.com/fmhy.png',
     favicon: `${meta.hostname}/favicon.ico`,
-    copyright: 'Copyright (c) 2023-present FMHY'
+    copyright: '版权所有 © 2023 至今 FMHY'
   })
 
   const posts: ContentData[] = await createContentLoader('posts/*.md', {

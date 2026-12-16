@@ -20,9 +20,9 @@ import type { DefaultTheme } from 'vitepress'
 
 export const meta = {
   name: 'freemediaheckyeah',
-  description: 'The largest collection of free stuff on the internet!',
+  description: '互联网上最大的免费资源合集！',
   hostname: 'https://fmhy.net',
-  keywords: ['stream', 'movies', 'gaming', 'reading', 'anime'],
+  keywords: ['流媒体', '电影', '游戏', '阅读', '动漫'],
   build: {
     api: true,
     nsfw: true

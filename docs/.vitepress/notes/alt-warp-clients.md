@@ -1,5 +1,5 @@
-#### Alternative Warp Clients
+#### 替代 Warp 客户端
 
-If you can't connect, try `Scanner Settings` -> `Endpoint` -> `Suggested` -> then try different IPs to find one that works
+如果连接不上，请尝试 `Scanner Settings` -> `Endpoint` -> `Suggested`，然后尝试不同的 IP 以找到一个可用的
 
 * https://github.com/bepass-org/oblivion

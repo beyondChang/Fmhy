@@ -1,34 +1,34 @@
 ---
-title: FAQ
-description: A List Of Questions And Answers Related To FMHY.
+title: 常见问题
+description: 与 FMHY 相关的一系列常见问题与解答。
 ---
 
-# FAQs
+# 常见问题
 
-**Q**: Why are there so few subreddit posts? *Is the sub dead?* :(
+**问**：为什么 Reddit 上的子版帖子这么少？*这个子版已经死了吗？* :(
 
-**A**: Posting has always been off as Reddit is where we make announcements. Our main focus is the **[Website](https://fmhy.net/)**, which has grown to include nearly 30k links. **It's 100% alive**, and gets updated [daily](https://redd.it/1pl8vl0). For a discussion sub, check out /r/Piracy, or join our [Discord](/other/discord) on Fridays.
+**答**：发帖一直都处于关闭状态，因为 Reddit 是我们发布公告的地方。我们的主要重心是 **[网站](https://fmhy.net/)**，它已经发展到包含近 3 万条链接。**它 100% 仍在活跃运营**，并且[每日](https://redd.it/1pl8vl0)都会更新。如果想参与讨论，可以查看 /r/Piracy，或者周五加入我们的 [Discord](/other/discord)。
 ***
-**Q**: Are the sites here safe to use?
+**问**：这里的站点使用起来安全吗？
 
-**A**: Yes, we always scan files and research sites before adding them. We also listen to the community, so if there's something you feel needs to be addressed you're more than welcome to contact us.
+**答**：安全，我们在添加文件和站点之前总会先扫描文件并调查站点。我们也会倾听社群的反馈，所以如果你觉得有什么需要处理的地方，非常欢迎联系我们。
 ***
-**Q**: The site won't load, what should I do?
+**问**：网站无法加载，我该怎么办？
 
-**A:** If you can't get the site to load, we'd recommend trying some of the methods listed [here](https://rentry.co/7vycxgn2), or try any of the [backups](https://github.com/fmhy/FMHY/wiki/Backups).
+**答：** 如果你无法让网站加载，我们建议试试[这里](https://rentry.co/7vycxgn2)列出的一些方法，或者试试任意一个[备份](https://github.com/fmhy/FMHY/wiki/Backups)。
 ***
-**Q**: How can I contact you?
+**问**：我怎样才能联系到你们？
 
-**A**: The best way is to join us in [Discord](/other/discord). Here you can submit links, get help or suggest changes to the wiki. [Mod messages](https://www.reddit.com/message/compose/?to=/r/FREEMEDIAHECKYEAH) are also always open.
+**答**：最好的方式是在 [Discord](/other/discord) 中加入我们。在这里你可以提交链接、获取帮助或向 wiki 建议修改。[Mod 消息](https://www.reddit.com/message/compose/?to=/r/FREEMEDIAHECKYEAH) 也一直开放。
 ***
-**Q**: Can I edit FMHY?
+**问**：我可以编辑 FMHY 吗？
 
-**A**: Absolutely. This project was made by and belongs to the community, so we allow anyone to suggest changes via [pull requests](https://github.com/fmhy/FMHYedit) or suggestions in our [Discord](/other/discord). We want this project to be as organized and useful as possible, so if you feel like you can help improve it, please do.
+**答**：当然可以。这个项目由社群创建并属于社群，因此我们允许任何人通过[拉取请求](https://github.com/fmhy/FMHYedit)或我们的 [Discord](/other/discord) 中的建议来提出改动。我们希望这个项目尽可能有条理且有用，所以如果你觉得自己能帮助改进它，请尽管动手。
 ***
-**Q**: Can I donate?
+**问**：我可以捐献吗？
 
-**A**: We appreciate that people want to support us, but we never have and never will accept donations. We maintain this project because it's fun and we want to help others, not make money.
+**答**：我们很感谢大家愿意支持我们，但我们从未也永远不会接受捐献。我们维护这个项目是因为它很有趣、我们想帮助他人，而不是为了赚钱。
 ***
-**Q**: When was FMHY created?
+**问**：FMHY 是什么时候创建的？
 
-**A**: The original sub was created on [April 29th, 2018](https://i.ibb.co/VJQmQ9t/image.png).
+**答**：最初的子版创建于 [2018 年 4 月 29 日](https://i.ibb.co/VJQmQ9t/image.png)。

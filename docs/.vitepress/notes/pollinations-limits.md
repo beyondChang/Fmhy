@@ -1,17 +1,17 @@
-#### Pollinations Limits
+#### Pollinations 限制
 
-For chat.pollinations.ai (and the underlying API), the rate limits depend on how you're using it:
+对于 chat.pollinations.ai（及其底层 API），速率限制取决于你如何使用它：
 
-**Anonymous / Free Tier (No Login)**
-- **Text/Chat**: ~1 request every **3 seconds** (per IP).
-- **Images**: ~1 request every **5 seconds** (per IP).
+**匿名 / 免费层级（未登录）**
+- **文字/聊天**：约每 **3 秒** 1 次请求（每 IP）。
+- **图像**：约每 **5 秒** 1 次请求（每 IP）。
 
-**Logged In (Pollen System)**
-- Users get a **daily free Pollen allowance** based on their tier.
-- **Publishable Keys (`pk_`)**: Rate limited to prevent abuse (e.g., ~1 pollen/hour per IP).
-- **Secret Keys (`sk_`)**: **No rate limits** (requests run as fast as you can pay for them with Pollen).
+**已登录（Pollen 系统）**
+- 用户根据其层级获得**每日免费 Pollen 额度**。
+- **可公开密钥（`pk_`）**：受限速率以防止滥用（例如，每 IP 约 1 pollen/小时）。
+- **机密密钥（`sk_`）**：**无速率限制**（请求速度取决于你为其支付 Pollen 的能力）。
 
-If you're hitting limits on the chat site:
-1. Slow down slightly (wait 3-5s between messages).
-2. **Log in** at [enter.pollinations.ai](https://enter.pollinations.ai) to use your daily free credits.
-3. If you need massive throughput, use an API key (`sk_`) with purchased credits.
+如果你在聊天站点上碰到限制：
+1. 稍微放慢（消息之间等 3-5 秒）。
+2. 在 [enter.pollinations.ai](https://enter.pollinations.ai) **登录**以使用你的每日免费点数。
+3. 如果你需要巨大吞吐量，请使用已购买点数的 API 密钥（`sk_`）。

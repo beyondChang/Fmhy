@@ -1,100 +1,100 @@
 ---
-title: Feedback
-description: Anonymous comments regarding FMHY
+title: 反馈
+description: 关于 FMHY 的匿名评论
 next: false
 prev: false
 lastUpdated: false
 outline: false
 ---
 
-### Feedback
+### 反馈
 
-:::tip What is this?
-Anonymous comments about FMHY from various social media platforms.
+:::tip 这是什么？
+来自各个社交媒体平台的关于 FMHY 的匿名评论。
 :::
 
 ***
 
-* *"Your sources have allowed me to give my father whatever shows or movies he asks for. Old stuff from when he was younger and all that. Stuff I wouldn't be able to access otherwise. It means a lot since he had heart surgery in Feb 2020 and cant really do much anymore, so its one of the few ways he can keep himself busy. Thank you."*
+* *“你们的来源让我能给父亲提供他想要的任何剧集或电影。都是他年轻时的老东西之类的。有些东西我本来根本无法获取。这对我来说意义重大，因为他在 2020 年 2 月做过心脏手术，现在真的做不了太多事，所以这是他为数不多能让自己忙起来的方式之一。谢谢。”*
 
-* *"Best Wiki ever. Wifey has stage 4 cancer. I am a working joe keeping this household afloat on warehouse wages while supporting our family. Finding this wiki has kept us close to our old way of life for free-fifty, lol! Books for the paperwhite, movies, TV, gaming, education, etc., etc. There is so much here that has enhanced our lives. And I find more in the depths every time I go exploring. Please don't ever quit updating/adding to this library of awesomeness! Anyway, I just wanted to drop an anonymous thank you for everything here. Amazing resource. Happy to have a carefully curated list instead of roaming blind into the internet wilds. You are doing some amazing works here. Basically my homepage now. Infinite Kudos!"*
+* *“有史以来最好的 Wiki。我老婆得了 4 期癌症。我是一个普通的上班族，靠仓库的工资维持这个家、养活家人。发现这个 wiki 让我们几乎免费地继续了过去的生活方式，哈哈！给 Paperwhite 看的书、电影、电视、游戏、教育等等，等等。这里有太多东西改善了我们的生活。每次我深入探索，都能发现更多东西。请永远不要停止更新/添加这个awesome 的资料库！总之，我只是想匿名感谢这里的一切。很棒的资源。很高兴能有一份精心整理的清单，而不是在互联网的荒野里盲目游荡。你们在这里做了不起的工作。现在这基本上就是我的主页。无尽的赞誉！”*
 
-* *"I am elderly and poor. Being able to watch movies and TV at home for free is saving my mental health. Your service is essential to so many people who need relief from the hardships of life at this time in history and from failing health after a lifetime of work."*
+* *“我又老又穷。能在家免费看电影和电视正在拯救我的心理健康。在这个历史时刻，对许多需要缓和生活艰辛、以及在劳作一生后健康衰退的人来说，你们的服务至关重要。”*
 
-* *"That's why I love FMHY so much. Before id spend hours and hours every day trying to hunt useful websites for myself."*
+* *“这就是我这么喜欢 FMHY 的原因。以前我每天都要花好几个小时试图为自己寻找有用的网站。”*
 
-* *"I love this website so much. I literally have it labelled as "Everything" in my favorites."*
+* *“我太爱这个网站了。我真的在收藏夹里把它标为「Everything」。”*
 
-* *"You have saved me in so many ways that it could not fit here in terms of the amount of text. I'm from a poor "third world" country and a portal like this allows me endless things that I simply can't afford! Keep up the good spirit and I wish you all the best from the bottom of my heart!"*
+* *“你们在很多方面帮了我，多到这里的文字都装不下。我来自一个贫穷的「第三世界」国家，像这样的门户让我能获得无数我根本买不起的东西！保持这种精神，我从心底祝你们一切顺利！”*
 
-* *"I love this website so much. I'm a current college student and the resources offered on this page have eased my stress in terms of finding textbooks and readings - thank you!"*
+* *“我太爱这个网站了。我现在是一名大学生，这个页面提供的资源减轻了我寻找教材和读物的压力——谢谢！”*
 
-* *"Y'all have helped not only me but my friends through college and the pandemic in ways you all probably don't even realize."*
+* *“你们不仅帮了我，还帮了我的朋友们度过大学和疫情，方式可能是你们自己都没有意识到的。”*
 
-* *"Thank you so much for this effort, guys, you are amazing, I stopped searching on google for stuff and got addicted to your website, keep going :)"*
+* *“伙计们，非常感谢你们的这份努力，你们太棒了，我不再用 google 找东西，而是迷上了你们的网站，继续加油 :)”*
 
-* *"Literally, when I need something, all I need to do is check here first! thank you for being here, for being access to everyone and anyone, I really really appreciate it!"*
+* *“说真的，当我需要什么东西时，我要做的就是先来这里查看！感谢你们的存在，感谢你们对所有人开放，我真的很感激！”*
 
-* *"Shoutout to you guys for letting my 60 year old mother feel like ms hackerman and enjoy her shows."*
+* *“向你们致敬，让我 60 岁的母亲感觉自己像黑客高手，还能愉快地看她的剧。”*
 
-* *"Me and my friends call your site the keys to the internet, its kinda amazing."*
+* *“我和朋友们把你们的网站称作互联网的钥匙，挺神奇的。”*
 
-* *"This website is genuinely a candidate for top 3 greatest websites to ever exist on the web. Thanks to it I was able to download games, build a whole local music library, watch all the movies and tv shows I want, read all the books I want. This website has genuinely enlightened me and guided me into new life and im forever thankful."*
+* *“这个网站真的配得上史上最伟大网站前三名。多亏了它，我能下载游戏、建立一整个本地音乐库、看我想看的电影和剧集、读我想读的书。这个网站真的启发了我，引导我进入新的生活，我永远感激。”*
 
-* *"Thank you to whoever made the website,it has made things easier for a lot of people. I pinned this website on an old laptop I installed linux mint xfce on for one of my dads friends who is about 65 years old and he loves it, free media is awesome."*
+* *“感谢做这个网站的人，它让很多人的生活更轻松了。我把这个网站固定在一台旧笔记本电脑上，我给一位大约 65 岁的父亲朋友装了 linux mint xfce，他非常喜欢，免费媒体太棒了。”*
 
-* *"A really great and detailed job of putting everything together. I hope you hear this a lot, but thanks for all the work you put in this, people appreciate it more than you think <3."*
+* *“把所有东西整合到一起的工作做得非常出色和细致。我希望你们经常听到这句话，但谢谢你们为这一切付出的所有努力，人们比你们想象的更感激 <3。”*
 
-* *"Thanks to FMHY, I was able to find a piece of software that upped my efficiency at work three-fold. Literal life-saver. Thank you!"*
+* *“多亏了 FMHY，我找到了一款软件，让我的工作效率提高了三倍。简直是救命稻草。谢谢！”*
 
-* *"Great site! It's so useful, I now know about a lot more apps and such. Definitely made my life easier!"*
+* *“很棒的网站！太有用了，我现在知道了更多应用之类的东西。确实让我的生活更轻松了！”*
 
-* *"The entirety of the site is a treasure trove for anybody that's looking access for virtually anything possible. I'm proud of you guys and the work you do. This site to me, is on par with the Internet Archive in terms of importance. Take care and keep going."*
+* *“对于任何想要获取几乎任何可能东西的人来说，整个网站都是一个宝库。我为你们和你们所做的工作感到骄傲。对我来说，这个网站的重要性可以与 Internet Archive 相提并论。保重，继续前进。”*
 
-* "*Your single domain which is now printed in my memory (fmhy.net) has been so much of a help to me cannot explain truly in words. Each one of you and others who contribute in this are saviors for us, I regularly check your site and visit some section to see some cool stuff, and yes I eventually find them. I should also mention the monthly updates which occurs when the month ends, I love to scroll through it entirely to check what I missed the last month, so yeah keep growing and keep providing the things you do.*."
+* *“你们那个如今已铭刻在我记忆中的单一域名（fmhy.net）对我的帮助实在太大，真的无法用语言完全表达。你们中的每一个人，以及其他参与贡献的人，都是我们的救星。我经常查看你们的网站，访问某个版块看看很酷的东西，而且是的，我最终总能找到它们。我还应该提一下每月月末的月度更新，我喜欢完整地把它们滚动看一遍，检查上个月我错过了什么，所以是的，继续成长，继续提供你们所提供的东西。*。”
 
-* *"I am in egypt where everything is not cheap and i discovered FMHY mid 2021, it has been one of the best websites for me as I have learned about computers and piracy as a whole, I also learned to use linux and programming which has lead me to find a job way easier now and I could provide for my whole family. You also made me the IT guy of the house and made me look like the cool nerd guy who has a website for anything."*
+* *“我在埃及，这里什么都不便宜，我在 2021 年中发现了 FMHY，它一直是我最好的网站之一，我由此了解了计算机和整个盗版世界，我还学会了使用 linux 和编程，这让我现在找工作时轻松得多，也让我能养活全家。你们还让我成了家里的 IT 大神，让我看起来像个什么网站都有的酷极客。”*
 
-* *"I recently finished my exams and im happy to say i got into med school. i am so beyond grateful for what you do. I didnt have the money for cram school and tutoring, i heavily relied on the resources here, and i will probably continue to do so. I want to become a gynecologist and hopefully bring some real change for the health of my fellow women. Thank you all!"*
+* *“我最近考完试，很高兴地告诉大家我考上了医学院。我对你们所做的一切感激不尽。我没有钱上补习班和请家教，我非常依赖这里的资源，而且我大概还会继续依赖下去。我想成为一名妇科医生，希望能为我们女性同胞的健康带来一些真正的改变。谢谢大家！”*
 
-* *"When I first started my BSL class, I found it difficult, mainly because I had no idea how to study. The course was expensive, and many of the other learning tools I looked into also cost money, which only increased the pressure. Then I discovered FMHY, and it truly became a fantastic resource! It supported me through British Sign Language Level 3 and made a significant, positive impact on my learning. I passed a few months ago, and I still enjoy watching the list grow. It makes me smile every time I check it. Free Media Heck Yeah! Please continue adding to it! I can't wait to see what comes next, and I am very grateful for all the effort you've put into FMHY."*
+* *“刚开始上 BSL 课程时，我觉得很难，主要是因为我根本不知道怎么学习。课程很贵，我研究过的许多其他学习工具也要花钱，这只会增加压力。后来我发现了 FMHY，它真的成了一个很棒的资源！它陪伴我度过了英国手语三级（British Sign Language Level 3），对我的学习产生了重大而积极的影响。我几个月前通过了考试，现在仍然喜欢看着这个清单不断变长。每次我查看它，都会让我微笑。Free Media Heck Yeah！请继续添加！我迫不及待想看接下来会有什么，也非常感谢你们为 FMHY 付出的所有努力。”*
 
-* *"I want to express my sincere appreciation for the wiki of useful resources. It has proven to be an invaluable source of information, providing a wide range of knowledge on various topics. The well-organized and comprehensive nature of the wiki has been instrumental in aiding my research and learning. I am truly grateful for the effort and dedication that has gone into curating and maintaining such a valuable repository of knowledge. Thank you for this exceptional resource."*
+* *“我想对这个充满有用资源的 wiki 表达我诚挚的感谢。它被证明是一个宝贵的信息来源，提供了涵盖各种主题的广泛知识。这个 wiki 组织良好且内容全面，对辅助我的学习和研究起到了重要作用。我由衷感激为策划和维护这样一个宝贵知识库所付出的努力和投入。感谢这份卓越的资源。”*
 
-* *"I've never had a dedicated site I can immediately go to that has virtually everything I need all in one singular organized, accessible and easy-to-use place. One thing I personally love is the flow of how everything is designed, it's super simple yet also very informative while still being incredibly appealing visually. Thank you to everyone who contributed to the compilation of this website!"*
+* *“我从来没有一个专门的网站可以立刻访问、几乎涵盖我需要的一切，全部集中在一个有条理、易获取且易用的地方。我个人最喜欢的一点是整体设计流程，它超级简单，同时又信息丰富，视觉上也极具吸引力。感谢所有为编制这个网站做出贡献的人！”*
 
-* *"Truthfully you guys provide a platform so captivating, from your main menu page you really don't know which way to go. Coz movies IT'S ALL THERE, AI fanatics IT'S ALL THERE, never did good at school NO PROBLEM YOU GOT OUR BACKS, well to cut my long story short A BIG THANKS from my side. At 52 I love discovering new things and you guys give just that. A World on it's own. Lovely stuff."*
+* *“说实话，你们提供了一个如此引人入胜的平台，从主菜单页面你真的不知道该往哪走。因为电影——全都有，AI 爱好者——全都有，以前在学校学习不好——没问题，我们挺你。长话短说，我这边致以大大的谢意。52 岁的我热爱发现新事物，而你们正好提供了这一点。一个自成一体的世界。很棒的东西。”*
 
-* *"FMHY has truly transformed my life, and I am honored to support it with my contributions. I genuinely cherish the opportunity to learn from and explore valuable resources, and FMHY brings me joy every day. I take great pleasure in sharing its helpful insights with my friends. I was excited to introduce my family to this wonderful website, and I am pleased to say they have come to love it just as much as I do."*
+* *“FMHY 真正改变了我的生活，我很荣幸能用自己的贡献支持它。我真心珍惜学习和探索有价值资源的机会，FMHY 每天都给我带来快乐。我很高兴能与朋友分享它有用的洞见。我兴奋地向家人介绍这个美妙的网站，而且我很高兴地说，他们也开始像我一样喜欢上它了。”*
 
-* *"FREE MEDIA, HECK YEAH! THAT SITE SAVED MY DAMN LIFE, AND I DON'T CARE WHO JUDGES ME FOR IT! YOU WANNA LOOK AT ME LIKE I'M CRAZY? GO AHEAD! I'LL SCREAM IT FROM THE ROOFTOPS WHILE POUNDING MY FIST ON THE TABLE! It's my lifeline, my everything, and you can't take that away from me!"*
+* *“免费媒体，太棒了！那个网站救了我该死的命，我不在乎谁因此评判我！你想用看疯子的眼神看我？尽管看！我要在屋顶上呐喊，同时把拳头砸在桌子上！它是我的生命线，我的一切，你们不能把它从我这里拿走！”*
 
-* *"I'm not kidding when I say my quality of life would be SO. MUCH. LOWER. if it wasn't for the people running this thing, as well as the people running all the tools we get to use. I seriously pray we get at least several more solid years of this style of internet."*
+* *“我说我的生活质量会低得多、低得多、低得多，绝不是开玩笑——如果不是运营这件事的人，以及运营我们所用全部工具的人。我真诚地祈祷我们至少还能再有几个这样稳固的互联网年头。”*
 
-* *"When I first started my BSL class, I found it difficult, mainly because I had no idea how to study. The course was expensive, and many of the other learning tools I looked into also cost money, which only increased the pressure. Then I discovered FMHY, and it truly became a fantastic resource! It supported me through British Sign Language Level 3 and made a significant, positive impact on my learning. I passed a few months ago, and I still enjoy watching the list grow. It makes me smile every time I check it. Free Media Heck Yeah! Please continue adding to it! I can't wait to see what comes next, and I am very grateful for all the effort you've put into FMHY."*
+* *“当我第一次开始上 BSL 课程时，我觉得很难，主要是因为我完全不知道如何学习。课程很贵，我研究过的许多其他学习工具也要花钱，这只会增加压力。后来我发现了 FMHY，它真的成了绝佳的资源！它陪伴我度过了英国手语三级（British Sign Language Level 3），并对我的学习产生了重大而积极的影响。我几个月前通过了考试，现在我仍然喜欢看着清单不断变长。每次我查看它都会让我微笑。免费媒体太棒了！请继续添加内容！我迫不及待想看看接下来会有什么，也非常感谢你们为 FMHY 投入的所有努力。”*
 
-* *"FMHY genuinely made my life better. I am someone who loves video editing and I think it is my true passion, and if it weren't for fmhy and r/piracy megathread, I would be extremely sad. Editing would be so pay to win. I don't think I have spent money in the last while because while most people window shop or look for stuff to buy to fill the void in their hearts, I can just find cool plugins and resources. Thank you to everyone in the community, your hard work is greatly appreciated."*
+* *“FMHY 真正让我的生活变得更好。我是一个热爱视频剪辑的人，我认为这是我真正的热情所在，如果不是因为 fmhy 和 r/piracy 的 megathread，我会非常难过。剪辑会变成氪金才能赢。我觉得我最近都没花过钱，因为当大多数人都在橱窗购物或找东西来填补内心的空虚时，我可以直接找到超棒的插件和资源。感谢社区里的每一个人，你们的辛勤工作非常受感激。”*
 
-* *"You guys have made this wonderful piece of combined knowledge into website, its like being exposed to what not I haven't seen/experienced in my life. I am really grateful for this initiative as I am not that financially blessed and I cannot afford a lot of the software out in the market, but due to fmhy I have access to nearly everything."*
+* *“你们把这份奇妙的综合知识做成了网站，就像接触到了我一生中未曾见过/经历过的事物。我真的很感激这个倡议，因为我并不那么富有，买不起市场上的很多软件，但因为 fmhy，我几乎能接触到一切。”*
 
-* *"Amazing stuff. Spent almost whole day browsing this and I got introduced to tons of great software. Thank you!!"*
+* *“太棒了。我几乎花了一整天浏览这个，了解到了大量很棒的软件。谢谢！！”*
 
-* *"I can't begin to express how much of a godsend this website is! Please keep up the terrific work and know that you are making a massive difference in the lives of students like me who can't always pay for subscriptions, or are just looking for a neat tool!"*
+* *“我无法表达这个网站有多么像天赐之物！请继续保持出色的工作，并知道你们正在给像我这样并不总能付得起订阅费、或者只是在寻找一个好用工具的学生们的生活带来巨大的改变！”*
 
-* *"Me and my sibling have made visiting this site a ritual. Seriously, we can't thank you enough for your work! Our broke third world living country asses would've never dreamed of seeing this much media."*
+* *“我和我的兄弟姐妹把访问这个网站变成了一种仪式。说真的，对你们的工作再怎么感谢都不为过！我们这些贫穷第三世界国家的人，做梦都想不到能看到这么多媒体资源。”*
 
-* *"I love FMHY's wiki, to the point I can't use the internet without it."*
+* *“我太爱 FMHY 的 wiki 了，以至于没有它我都无法上网。”*
 
-* *"In this age of the internet, search engines are getting worse to find stuff we searching for. This site has helped me not only the when I can't find something on search engines, but also to find new stuff I didn't know existed. I go here first before I consult google. Thank you and everyone for your hard work. Don't loose this site, no matter the cost."*
+* *“在这个互联网时代，搜索引擎越来越难找到我们要找的东西。这个网站不仅在我无法用搜索引擎找到东西时帮了我，也让我发现了以前不知道存在的新东西。在咨询 google 之前，我先来这里。谢谢你和所有人的辛勤工作。无论如何都不要失去这个网站。”*
 
-* *"Before finding this, I've been searching google myself and have experienced viruses, fake info, and just bad advice. But the amazing guides and links on FMHY really make it so much safer and simpler to find the things I need. I'm sort of the tech person in my family, so it saves me from so much testing and work."*
+* *“在发现这个之前，我自己一直在 google 上搜索，遇到过病毒、假信息和糟糕的建议。但 FMHY 上很棒的指南和链接真的让我找需要的东西变得安全得多、也简单得多。我算是家里的技术担当，所以它省去了我大量的测试和工作。”*
 
-* *"This wiki is one of the best out there, seriously. Keep up the great work!"*
+* *“这个 wiki 真的是最好的之一，说真的。继续保持出色的工作！”*
 
-* *"This is the best wiki EVER, and I hope that the admins/people maintaining this wiki keep on adding cool stuff like this!"*
+* *“这是有史以来最好的 wiki，我希望维护这个 wiki 的管理员/人们继续添加这样的好东西！”*
 
-* *"I love having an extreme amount of privacy. And it's not just for piracy, so this is REALLY useful. Thanks!"*
+* *“我喜欢拥有极高程度的隐私。而且这不仅仅是为了盗版，所以它真的非常有用。谢谢！”*
 
-* *"Every person I share this sub with is always completely grateful, and it's no wonder why."*
+* *“我分享这个子版给每个人，他们总是非常感激，这不足为奇。”*
 
-* *"Finding out about FMHY's wiki is the best thing that has happened to me, it has helped me so much in every way imaginable, i'm very grateful, keep it up!"*
+* *“发现 FMHY 的 wiki 是发生在我身上最好的事情，它在方方面面都帮了我很多，我非常感激，继续保持！”*

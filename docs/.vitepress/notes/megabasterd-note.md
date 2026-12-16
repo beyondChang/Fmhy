@@ -1,3 +1,3 @@
-#### Megabasterd Note
+#### Megabasterd 提示
 
-Free proxies work but they are very hit and miss.
+免费代理可以使用，但很不稳定。

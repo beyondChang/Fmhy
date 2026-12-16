@@ -1,3 +1,3 @@
-#### Rethink Note
+#### Rethink 提示
 
-Keep in mind that their blocklists are only updated once every 8 days.
+请记住，他们的阻止列表只每 8 天更新一次。

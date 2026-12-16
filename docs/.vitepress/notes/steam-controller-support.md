@@ -1,3 +1,3 @@
-#### Steam Controller Support
+#### Steam 手柄支持
 
-Steam has built in support for most controller types, just add your games to Steam, right click the game, and turn on your controller.
+Steam 内置了对大多数手柄类型的支持，只需将你的游戏添加到 Steam，右键点击游戏，然后打开你的手柄即可。

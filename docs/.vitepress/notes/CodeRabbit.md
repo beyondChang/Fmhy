@@ -1,1 +1,1 @@
-Note you can get free pro by installing code rabbit on a public github/gitlab repo, as they offer a free open source plan with no popularity requirements or approval/forms.
+提示：你可以通过将 code rabbit 安装到公开的 github/gitlab 仓库来免费获得 pro，因为他们提供免费开源计划，没有热度要求或审批/表单。

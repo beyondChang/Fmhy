@@ -1,2 +1,2 @@
-#### Foxit Warning
-The installer tries to install McAfee WebAdvisor + PhantomPDF Business. They can be skipped by clicking "decline" both times.
+#### Foxit 警告
+安装程序会尝试安装 McAfee WebAdvisor + PhantomPDF Business。两次都点击 "decline" 即可跳过。

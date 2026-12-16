@@ -1,10 +1,10 @@
-#### OneClick Note
+#### OneClick 提示
 
-Main features include:
-- Download links straight to Google Drive.
-- Torrent to Google Drive.
-- Google Drive Download Manager (similar to pyLoad).
-- Spotify Downloader.
-- Jellyfin Support.
-- RClone + WebUI.
-- And much more.
+主要功能包括：
+- 将下载链接直接转到 Google Drive。
+- 将 Torrent 转到 Google Drive。
+- Google Drive 下载管理器（类似于 pyLoad）。
+- Spotify 下载器。
+- Jellyfin 支持。
+- RClone + WebUI。
+- 以及更多。

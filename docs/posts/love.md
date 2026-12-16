@@ -1,6 +1,6 @@
 ---
-title: To those who feel unloved, misunderstood, or afraid
-description: A message of unconditional love 🤍
+title: 致那些感到不被爱、被误解或恐惧的人
+description: 一份无条件的爱的信息 🤍
 date: 2026-09-22
 next: false
 
@@ -11,30 +11,30 @@ footer: true
 
 <Post authors="nbats" />
 
-I understand the world can feel devoid of love, but I swear, there is a spark within humanity that has the capability to care deeply. To love unconditionally. It doesn't always shine through us all, but it exists, it's real, it's tangible, and no one is exempt from it.
+我理解这个世界有时会让人感觉毫无爱意，但我发誓，在人性之中有一簇火花，能够深切地关怀他人。无条件地去爱。它并不总是在我们所有人身上闪耀，但它存在，它是真实的，是可以感知的，没有人被排除在外。
 
-We often see it shine through parents, as so many of you do truly love your children unconditionally. I was lucky enough to have that, parents that always put me first. Always listened to me, wanted the best for me, and did everything they could to make sure I had a happy life growing up, and I did. I was very lucky, but as I'm sure many of you reading this are aware, that is not a universal experience.
+我们经常看到它在父母身上闪耀，因为你们中许多人都真心无条件地爱着自己的孩子。我很幸运拥有这样的父母，他们总是把我放在第一位。总是倾听我，希望我最好，竭尽所能确保我在成长过程中拥有快乐的生活，我也确实拥有了。我非常幸运，但我确信许多读到这篇文章的人都知道，这并非普遍的体验。
 
-A long time ago when I was in school, there was a boy who would bully me. He would punch me in the arm, toss things at me, chase me, etc. As you can imagine, I was not fond of him. One day, I was getting a ride home, and I saw him out the window walking to his dad's car, which had been parked 2 miles away from the actual school. I then witnessed him get smacked very hard in the face by his father and yelled at for "being too slow walking."
+很久以前我上学时，有一个男孩会霸凌我。他会打我的手臂、朝我扔东西、追我等等。你可以想象，我并不喜欢他。有一天，我搭车回家，透过窗户看到他走向他爸爸的车，那辆车停在离学校实际位置 2 英里远的地方。然后我目睹他被父亲狠狠扇了一巴掌，并因为“走得太慢”而被责骂。
 
-In that moment it all made sense. I understood the situation and why he had treated the world around him, and me, the way he did. The person who was supposed to be a positive example for him in his life taught him to handle his negative feelings with violence, and I felt horrible for him and his situation. I never viewed him the same way again.
+在那一刻，一切都说得通了。我理解了这种情况，也理解了他为什么那样对待周围的世界和我。那个本应成为他人生中正面榜样的人，却教会他用暴力来处理负面情绪，我为他和他的处境感到难受。从那以后，我再也没有用同样的眼光看待他。
 
-From that point on, I started treating him much more kindly; I no longer cared that he had lashed out at me at all, and in time he stopped messing with me, and we ended up becoming friends. I learned then that a lot of the time, people treat the world the way they feel the world is treating them.
+从那时起，我开始更友善地对待他；我不再在意他曾经对我发火，随着时间推移，他不再找我的麻烦，我们最终成了朋友。我那时学到，很多时候，人们对待世界的方式，正是他们感觉世界对待自己的方式。
 
-I now know that when someone is full of anger and hatred, that is usually a sign that person has experienced much pain in their lives and likely very little love from their fellow beings. When someone feels deeply unloved and hurt, the odds of them hurling negativity back at the world are greatly increased.
+我现在知道，当一个人充满愤怒和仇恨时，这通常表明这个人在一生中经历过很多痛苦，并且从同类那里得到的爱可能非常少。当一个人深深感到不被爱和受伤时，他们把消极情绪回击给世界的可能性会大大增加。
 
-This is why it's so important for us to make sure those around us are genuinely loved, understood, and comforted where we can. To not let our own pain turn us into bad examples for those we care for.
+这就是为什么我们必须在力所能及的范围内，确保身边的人得到真正的爱、理解和安慰，这如此重要。不要让我们自己的痛苦把我们变成我们所关心之人的坏榜样。
 
-Show others that same pain can be used as energy and motivation to want to prevent those negative feelings in others, rather than cause them. That one of the most wonderful parts of getting to live a human life is the chance to affect the lives around us in a positive way. To pick people up, to comfort them when they're afraid or down. To help show those who feel lost their true power and potential.
+向他人展示，同样的痛苦可以转化为能量和动力，去阻止他人产生那些负面情绪，而不是制造它们。活出人生最奇妙的部分之一，就是有机会以积极的方式影响我们周围的生活。去扶起他人，在他们恐惧或低落时安慰他们。帮助那些感到迷失的人看到自己真正的力量和潜力。
 
-Be their light, love them unconditionally, put them first, and show them something they've never seen before.
+成为他们的光，无条件地爱他们，把他们放在第一位，向他们展示他们从未见过的东西。
 
-Show them a strength that defies all odds, that despite pain, despite the flaws of the world, we rise above it every single time. We don't use it as an excuse to do harm to others or to hate the world; instead, we use it as an excuse to flood the world with the opposite. With equality, understanding, and pure, unwavering love for not just those close to us, but for humanity. 
+向他们展示一种无视一切不可能的力量，即尽管有痛苦，尽管世界有缺陷，我们每一次都能超越它。我们不用它作为伤害他人或憎恨世界的借口；相反，我们用它作为让世界充满相反事物的借口。充满平等、理解，以及对不仅身边亲近之人，而且对全人类的纯粹、坚定不移的爱。
 
-**Prove to them this world really is their home.**
+**向他们证明，这个世界真的是他们的家。**
 
 ***
 
-*"Well, I suppose it's an invitation, "won't you be my neighbor?" It's an invitation for somebody to be close to you. You know, I think everybody longs to be loved, and longs to know that he or she is lovable. And consequently, the greatest thing that we can do is to help somebody know that they're loved and capable of loving."* - Mister Rogers
+*"嗯，我想这是一份邀请，“你愿意做我的邻居吗？”这是邀请某人与你亲近。你知道，我想每个人都渴望被爱，都渴望知道自己是可爱的。因此，我们能做的最伟大的事情，就是帮助某人知道他们被爱着，并且有能力去爱。"* —— Mister Rogers
 
 https://redd.it/1wn7vfq

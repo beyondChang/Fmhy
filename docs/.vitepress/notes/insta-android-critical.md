@@ -1,2 +1,2 @@
-#### Modded Android Instagram Warning
-Recently, using patched or modified Instagram clients has reported a surge in account bans and terminations. The cause remains unclear, so use these clients at your own risk.
+#### 修改版 Android Instagram 警告
+最近，使用打磨过或修改过的 Instagram 客户端报告了账号封禁和终止的激增。原因仍不明确，所以请自行承担风险使用这些客户端。

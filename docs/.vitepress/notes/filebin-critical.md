@@ -1,2 +1,2 @@
-#### Filebin Warning
- Anyone with a link to a "bin" has full access to it. They can add new files, delete existing files, etc.
+#### Filebin 警告
+ 任何拥有某个 "bin" 链接的人都可完全访问它。他们可以添加新文件、删除现有文件等。

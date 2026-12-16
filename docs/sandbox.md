@@ -1,30 +1,30 @@
 ---
-title: Sandbox
+title: 沙盒
 ---
 
-### Sandbox
+### 沙盒
 
 :::info
-Testing info
+测试信息
 :::
 
 :::tip
-Testing tip
+测试提示
 :::
 
 :::warning
-Testing warning
+测试警告
 :::
 
 :::danger
-Testing danger
+测试危险
 :::
 
 :::details
-Testing details
+测试详情
 :::
 
-### Critical note test
+### 关键提示测试
 
-- [Pangu7](https://ios.cfw.guide/installing-pangu7/) - Test warning icon / [Warning](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/pangu7-critical.md)
-- [Buster](https://github.com/dessant/buster) - Test non-critical tooltip / [Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/buster-note.md)
+- [Pangu7](https://ios.cfw.guide/installing-pangu7/) - 测试警告图标 / [警告](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/pangu7-critical.md)
+- [Buster](https://github.com/dessant/buster) - 测试非关键工具提示 / [提示](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/buster-note.md)

@@ -1,3 +1,3 @@
-#### Nekoweb Note
+#### Nekoweb 提示
 
-Bandwidth is generally unlimited, but you might be asked to upgrade to a higher tier if your site consumes a huge amount.
+带宽通常是不限的，但如果你的网站消耗量巨大，你可能会被要求升级到更高层级。

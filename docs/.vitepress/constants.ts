@@ -303,7 +303,12 @@ export const search: DefaultTheme.Config['search'] = {
 
       if (!isPostOrOther) {
         // I do this as env.frontmatter is not available until I call `md.render`
-        if (contents.includes('Beginners Guide'))
+        // "Beginners Guide" is kept in the page body as a stable marker, but the
+        // localized title is accepted as well.
+        if (
+          contents.includes('Beginners Guide') ||
+          contents.includes('新手指南')
+        )
           contents = transformGuide(contents)
 
         contents = transform(contents)

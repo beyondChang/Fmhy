@@ -1,6 +1,7 @@
 proseWrap: always
 semi: false
 singleQuote: true
+endOfLine: auto
 printWidth: 80
 trailingComma: none
 htmlWhitespaceSensitivity: ignore

@@ -1,6 +1,6 @@
 ---
 title: FMHY Discord
-description: Current status of the FMHY Discord, fetched live from the wiki.
+description: FMHY Discord 的当前状态，实时从 wiki 获取。
 editLink: false
 outline: false
 next: false

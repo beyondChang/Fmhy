@@ -1,6 +1,6 @@
 ---
-title: How-to Search FMHY
-description: Various tools to help you query FMHY.
+title: 如何搜索 FMHY
+description: 帮助你查询 FMHY 的各种工具。
 date: 2023-01-07
 next: false
 
@@ -11,54 +11,54 @@ footer: true
 
 <Post authors="nbats" />
 
-### [Streamlit Search](https://fmhy-search.streamlit.app/)
+### [Streamlit 搜索](https://fmhy-search.streamlit.app/)
 
-Search engine hosted on Streamlit
-
----
-
-### [Website Search](https://fmhy.net/)
-
-Built-in search on **fmhy.net** and its mirrors.
+托管在 Streamlit 上的搜索引擎
 
 ---
 
-### [GitHub Search](https://github.com/search?q=repo%3Afmhy%2FFMHY+&type=wikis)
+### [网站搜索](https://fmhy.net/)
 
-GitHub page search engine
+**fmhy.net** 及其镜像站的内置搜索。
 
 ---
 
-### [Bookmark Extension](https://github.com/mian196/fmhy-bookmarks-extension) / [Bookmark HTML](https://github.com/fmhy/bookmarks)
+### [GitHub 搜索](https://github.com/search?q=repo%3Afmhy%2FFMHY+&type=wikis)
 
-Turn FMHY into browser bookmarks
+GitHub 页面搜索引擎
+
+---
+
+### [书签扩展](https://github.com/mian196/fmhy-bookmarks-extension) / [Bookmark HTML](https://github.com/fmhy/bookmarks)
+
+将 FMHY 转换为浏览器书签
 
 ---
 
 ### [FMHY Goggles](https://github.com/fmhy/bookmarks#goggle)
 
-Search FMHY using Brave Goggles
+使用 Brave Goggles 搜索 FMHY
 
 ---
 
-### [Python Script](https://github.com/Rust1667/a-FMHY-search-engine)
+### [Python 脚本](https://github.com/Rust1667/a-FMHY-search-engine)
 
-Search the Markdown via a Python script
+通过 Python 脚本搜索 Markdown
 
 ---
 
 ### [Raw Markdown](https://fmhy.net/single-page.md) / [2](https://api.fmhy.net/single-page)
 
-Search the Markdown manually (Ctrl+F)
+手动搜索 Markdown（Ctrl+F）
 
 ---
 
 ### [Dupe Checker](https://link-checker-215e95.gitlab.io/) / [Alt](https://fmhycheck.vercel.app/) / [App](https://github.com/fmhy/dupe-checker)
 
-FMHY Dupe Check Tool
+FMHY 重复链接检查工具
 
 ---
 
-### Search Page Backups
+### 搜索页面备份
 
 [FMHY.net](https://fmhy.net/posts/search) / [Reddit](https://redd.it/105xraz)

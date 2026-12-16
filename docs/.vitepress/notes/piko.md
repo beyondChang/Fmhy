@@ -1,5 +1,5 @@
-#### Piko Note
+#### Piko 提示
 
-See this [guide](https://wispydocs.pages.dev/morphe-obtainium/) for a pre-patched Obtainium configuration.
+查看这份[指南](https://wispydocs.pages.dev/morphe-obtainium/)，了解预先打磨过的 Obtainium 配置。
 
-Alternatively add the repo URL to Morphe patch sources to patch the app locally.
+或者将仓库 URL 添加到 Morphe 补丁来源，以在本地为应用打补丁。

@@ -1,2 +1,2 @@
-#### FileZilla Warning
-The version of FileZilla on FileZilla's front page has adware, but the non-adware version is the only link on FMHY. You can also find the non-adware version by pressing download on the FileZilla front page, then clicking "Show additional download options" under "More download options" at the download page.
+#### FileZilla 警告
+FileZilla 首页上的 FileZilla 版本带有广告软件，而 FMHY 上唯一的链接是无广告软件版本。你也可以在 FileZilla 首页点击下载，然后在下载页面的 "More download options" 下点击 "Show additional download options" 来找到无广告软件版本。

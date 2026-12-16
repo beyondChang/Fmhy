@@ -1,15 +1,15 @@
 #### Captcha 4PDA
 
-You can select the bottom checkbox which translates to "I can't enter the answer."
+你可以选择底部的复选框，其含义是 "我无法输入答案。"
 
-Or try this prompt in an AI chatbot:
+或者向 AI 聊天机器人尝试以下提示词：
 
-"Transcribe this handwritten Russian text and calculate the total number.
+"转录这段手写俄文并计算总数。
 
-Keep in mind that words may be split or wrapped across line breaks without a hyphen.
+请注意单词可能在换行处被拆分或换行，且没有连字符。
 
-Transcribe each line verbatim.
+逐行照录每行。
 
-Before correcting any suspected typos, check if trailing letters at the end of a line attach to the start of the next line to form a valid word (e.g., 'во' + 'семьдесят' = 'восемьдесят'). Do not discard trailing letters.
+在修正任何疑似拼写错误之前，请检查行尾的尾部字母是否能接到下一行开头组成有效单词（例如，'во' + 'семьдесят' = 'восемьдесят'）。不要丢弃尾部字母。
 
-Assemble the full Russian number phrase and calculate the final integer."
+拼接完整的俄文数字短语并计算最终整数。"

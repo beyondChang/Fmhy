@@ -1,3 +1,3 @@
-#### General Tweak Warning
+#### 常规调整警告
 
-Do not blindly follow any tutorials or guides that focus on manipulating the browser's internal settings. Changing user preference settings (with custom user.js files) can and most probably will cause issues during your browsing session (some changes conflicting with each other, some refusing to work at all, and more). Always research thoroughly before applying any changes to your browser config.
+不要盲目遵循任何专注于操纵浏览器内部设置的教程或指南。更改用户偏好设置（使用自定义 user.js 文件）可能而且很可能会在你的浏览过程中引发问题（有些更改相互冲突，有些完全不起作用，等等）。在对浏览器配置进行任何更改之前，请务必进行充分研究。

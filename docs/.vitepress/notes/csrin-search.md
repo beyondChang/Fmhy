@@ -1,5 +1,5 @@
-#### CS.RIN Search
+#### CS.RIN 搜索
 
-If your initial search doesn't work, try searching the same term again within the "search these results" engine on the results screen.
+如果初始搜索没有结果，请在结果屏幕上的 "search these results" 引擎中再次搜索同一词条。
 
 ![CS.RIN Search example](https://i.ibb.co/kVDFz19T/42ksbb6.png)
